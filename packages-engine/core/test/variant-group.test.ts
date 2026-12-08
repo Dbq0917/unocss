@@ -142,6 +142,18 @@ describe('variant-group', () => {
     expect(expandVariantGroup('a:(b-[c]=d)')).toEqual('a:(b-[c]=d)')
     expect(expandVariantGroup('a:(b-[c]=d e[f])')).toEqual('a:(b-[c]=d e[f])')
   })
+
+  it('keeps long prefix runs unchanged', () => {
+    // The previous regex rescanned the whole suffix at every prefix unit.
+    const input = `${'[&[data-a=b]]:'.repeat(10_000)}x`
+    expect(expandVariantGroup(input)).toBe(input)
+  })
+
+  it('does not expand arrow functions', () => {
+    expect(expandVariantGroup('a:(p-1) => {}')).toBe('a:(p-1) => {}')
+    expect(expandVariantGroup('a:(p-1)\n=> {}')).toBe('a:(p-1)\n=> {}')
+    expect(expandVariantGroup('a:(p-1)= > {}')).toBe('a:p-1= > {}')
+  })
 })
 
 describe('collapse-variant-group', () => {
@@ -179,5 +191,12 @@ describe('collapse-variant-group', () => {
 
   it('treats quotes outside brackets as literal characters', () => {
     expect(collapseVariantGroup('don\'t hover:p-1 hover:p-2', ['hover:'])).toBe('don\'t hover:(p-1 p-2)')
+  })
+
+  it('collapses many distinct prefixes', () => {
+    const prefixes = Array.from({ length: 10_000 }, (_, i) => `v${i}:`)
+    const expanded = prefixes.map(prefix => `${prefix}p-1 ${prefix}p-2`).join(' ')
+    const expected = prefixes.map(prefix => `${prefix}(p-1 p-2)`).join(' ')
+    expect(collapseVariantGroup(expanded, prefixes)).toBe(expected)
   })
 })

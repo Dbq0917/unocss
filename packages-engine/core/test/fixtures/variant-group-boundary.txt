@@ -1,0 +1,3291 @@
+hover:(p-0 m-0) /*0*/
+<script>const fn1 = () => { hover:(p6) => {} }</script> /*1*/
+const s2 = 'hover:(p-1 p-2)' /*2*/
+hover:(content-['a b'] p-2) /*3*/
+hover:(content-["a b"] p-2) /*4*/
+[&[data-x="a b"]]:(p-1 m-2) /*5*/
+sm:hover:(dark:(p-1 text-red) m-2) /*6*/
+a-(b c-(d e f)) /*7*/
+[&[[data-deep=b]]]:(p-1 p-2) /*8*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*9*/
+<div class="word10.replace(/-(w)/g)" /> /*10*/
+const arrow11 = (hover:(p-1)) => p /*11*/
+hover:(p-1) => {} /*12*/
+hover:( /*13*/
+hover:(p-1 p-2 /*14*/
+x:(content-['a\' b'] p-2) /*15*/
+x:(content-["a\" b"] p-2) /*16*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*17*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*18*/
+a:b:(c d) /*19*/
+a-:(b c) /*20*/
+hover:(p-1	abc	p-2) /*21*/
+hover:(
+p-1
+p-2
+) /*22*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*23*/
+prefix: a-(~ b c) /*24*/
+hover:(bg-[url('http://x25/a_b.png')] p-1) /*25*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*26*/
+foo:(bar:(baz:(p-1 p-2))) /*27*/
+[x:(pq)]hover:(p-1 p-2) /*28*/
+:hover:(p-1 p-2) /*29*/
+hover:(　p-1 p-2　) /*30*/
+hover:(p-1 m-3) /*31*/
+<script>const fn32 = () => { hover:(p6) => {} }</script> /*32*/
+const s33 = 'hover:(p-1 p-2)' /*33*/
+hover:(content-['a b'] p-2) /*34*/
+hover:(content-["a b"] p-2) /*35*/
+[&[data-x="a b"]]:(p-1 m-2) /*36*/
+sm:hover:(dark:(p-1 text-red) m-2) /*37*/
+a-(b c-(d e f)) /*38*/
+[&[[data-deep=b]]]:(p-1 p-2) /*39*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*40*/
+<div class="word41.replace(/-(w)/g)" /> /*41*/
+const arrow42 = (hover:(p-1)) => p /*42*/
+hover:(p-1) => {} /*43*/
+hover:( /*44*/
+hover:(p-1 p-2 /*45*/
+x:(content-['a\' b'] p-2) /*46*/
+x:(content-["a\" b"] p-2) /*47*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*48*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*49*/
+a:b:(c d) /*50*/
+a-:(b c) /*51*/
+hover:(p-1	abc	p-2) /*52*/
+hover:(
+p-1
+p-2
+) /*53*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*54*/
+prefix: a-(~ b c) /*55*/
+hover:(bg-[url('http://x56/a_b.png')] p-1) /*56*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*57*/
+foo:(bar:(baz:(p-1 p-2))) /*58*/
+[x:(pq)]hover:(p-1 p-2) /*59*/
+:hover:(p-1 p-2) /*60*/
+hover:(　p-1 p-2　) /*61*/
+hover:(p-2 m-6) /*62*/
+<script>const fn63 = () => { hover:(p6) => {} }</script> /*63*/
+const s64 = 'hover:(p-1 p-2)' /*64*/
+hover:(content-['a b'] p-2) /*65*/
+hover:(content-["a b"] p-2) /*66*/
+[&[data-x="a b"]]:(p-1 m-2) /*67*/
+sm:hover:(dark:(p-1 text-red) m-2) /*68*/
+a-(b c-(d e f)) /*69*/
+[&[[data-deep=b]]]:(p-1 p-2) /*70*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*71*/
+<div class="word72.replace(/-(w)/g)" /> /*72*/
+const arrow73 = (hover:(p-1)) => p /*73*/
+hover:(p-1) => {} /*74*/
+hover:( /*75*/
+hover:(p-1 p-2 /*76*/
+x:(content-['a\' b'] p-2) /*77*/
+x:(content-["a\" b"] p-2) /*78*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*79*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*80*/
+a:b:(c d) /*81*/
+a-:(b c) /*82*/
+hover:(p-1	abc	p-2) /*83*/
+hover:(
+p-1
+p-2
+) /*84*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*85*/
+prefix: a-(~ b c) /*86*/
+hover:(bg-[url('http://x87/a_b.png')] p-1) /*87*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*88*/
+foo:(bar:(baz:(p-1 p-2))) /*89*/
+[x:(pq)]hover:(p-1 p-2) /*90*/
+:hover:(p-1 p-2) /*91*/
+hover:(　p-1 p-2　) /*92*/
+hover:(p-3 m-2) /*93*/
+<script>const fn94 = () => { hover:(p6) => {} }</script> /*94*/
+const s95 = 'hover:(p-1 p-2)' /*95*/
+hover:(content-['a b'] p-2) /*96*/
+hover:(content-["a b"] p-2) /*97*/
+[&[data-x="a b"]]:(p-1 m-2) /*98*/
+sm:hover:(dark:(p-1 text-red) m-2) /*99*/
+a-(b c-(d e f)) /*100*/
+[&[[data-deep=b]]]:(p-1 p-2) /*101*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*102*/
+<div class="word103.replace(/-(w)/g)" /> /*103*/
+const arrow104 = (hover:(p-1)) => p /*104*/
+hover:(p-1) => {} /*105*/
+hover:( /*106*/
+hover:(p-1 p-2 /*107*/
+x:(content-['a\' b'] p-2) /*108*/
+x:(content-["a\" b"] p-2) /*109*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*110*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*111*/
+a:b:(c d) /*112*/
+a-:(b c) /*113*/
+hover:(p-1	abc	p-2) /*114*/
+hover:(
+p-1
+p-2
+) /*115*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*116*/
+prefix: a-(~ b c) /*117*/
+hover:(bg-[url('http://x118/a_b.png')] p-1) /*118*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*119*/
+foo:(bar:(baz:(p-1 p-2))) /*120*/
+[x:(pq)]hover:(p-1 p-2) /*121*/
+:hover:(p-1 p-2) /*122*/
+hover:(　p-1 p-2　) /*123*/
+hover:(p-4 m-5) /*124*/
+<script>const fn125 = () => { hover:(p6) => {} }</script> /*125*/
+const s126 = 'hover:(p-1 p-2)' /*126*/
+hover:(content-['a b'] p-2) /*127*/
+hover:(content-["a b"] p-2) /*128*/
+[&[data-x="a b"]]:(p-1 m-2) /*129*/
+sm:hover:(dark:(p-1 text-red) m-2) /*130*/
+a-(b c-(d e f)) /*131*/
+[&[[data-deep=b]]]:(p-1 p-2) /*132*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*133*/
+<div class="word134.replace(/-(w)/g)" /> /*134*/
+const arrow135 = (hover:(p-1)) => p /*135*/
+hover:(p-1) => {} /*136*/
+hover:( /*137*/
+hover:(p-1 p-2 /*138*/
+x:(content-['a\' b'] p-2) /*139*/
+x:(content-["a\" b"] p-2) /*140*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*141*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*142*/
+a:b:(c d) /*143*/
+a-:(b c) /*144*/
+hover:(p-1	abc	p-2) /*145*/
+hover:(
+p-1
+p-2
+) /*146*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*147*/
+prefix: a-(~ b c) /*148*/
+hover:(bg-[url('http://x149/a_b.png')] p-1) /*149*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*150*/
+foo:(bar:(baz:(p-1 p-2))) /*151*/
+[x:(pq)]hover:(p-1 p-2) /*152*/
+:hover:(p-1 p-2) /*153*/
+hover:(　p-1 p-2　) /*154*/
+hover:(p-5 m-1) /*155*/
+<script>const fn156 = () => { hover:(p6) => {} }</script> /*156*/
+const s157 = 'hover:(p-1 p-2)' /*157*/
+hover:(content-['a b'] p-2) /*158*/
+hover:(content-["a b"] p-2) /*159*/
+[&[data-x="a b"]]:(p-1 m-2) /*160*/
+sm:hover:(dark:(p-1 text-red) m-2) /*161*/
+a-(b c-(d e f)) /*162*/
+[&[[data-deep=b]]]:(p-1 p-2) /*163*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*164*/
+<div class="word165.replace(/-(w)/g)" /> /*165*/
+const arrow166 = (hover:(p-1)) => p /*166*/
+hover:(p-1) => {} /*167*/
+hover:( /*168*/
+hover:(p-1 p-2 /*169*/
+x:(content-['a\' b'] p-2) /*170*/
+x:(content-["a\" b"] p-2) /*171*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*172*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*173*/
+a:b:(c d) /*174*/
+a-:(b c) /*175*/
+hover:(p-1	abc	p-2) /*176*/
+hover:(
+p-1
+p-2
+) /*177*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*178*/
+prefix: a-(~ b c) /*179*/
+hover:(bg-[url('http://x180/a_b.png')] p-1) /*180*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*181*/
+foo:(bar:(baz:(p-1 p-2))) /*182*/
+[x:(pq)]hover:(p-1 p-2) /*183*/
+:hover:(p-1 p-2) /*184*/
+hover:(　p-1 p-2　) /*185*/
+hover:(p-6 m-4) /*186*/
+<script>const fn187 = () => { hover:(p6) => {} }</script> /*187*/
+const s188 = 'hover:(p-1 p-2)' /*188*/
+hover:(content-['a b'] p-2) /*189*/
+hover:(content-["a b"] p-2) /*190*/
+[&[data-x="a b"]]:(p-1 m-2) /*191*/
+sm:hover:(dark:(p-1 text-red) m-2) /*192*/
+a-(b c-(d e f)) /*193*/
+[&[[data-deep=b]]]:(p-1 p-2) /*194*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*195*/
+<div class="word196.replace(/-(w)/g)" /> /*196*/
+const arrow197 = (hover:(p-1)) => p /*197*/
+hover:(p-1) => {} /*198*/
+hover:( /*199*/
+hover:(p-1 p-2 /*200*/
+x:(content-['a\' b'] p-2) /*201*/
+x:(content-["a\" b"] p-2) /*202*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*203*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*204*/
+a:b:(c d) /*205*/
+a-:(b c) /*206*/
+hover:(p-1	abc	p-2) /*207*/
+hover:(
+p-1
+p-2
+) /*208*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*209*/
+prefix: a-(~ b c) /*210*/
+hover:(bg-[url('http://x211/a_b.png')] p-1) /*211*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*212*/
+foo:(bar:(baz:(p-1 p-2))) /*213*/
+[x:(pq)]hover:(p-1 p-2) /*214*/
+:hover:(p-1 p-2) /*215*/
+hover:(　p-1 p-2　) /*216*/
+hover:(p-7 m-0) /*217*/
+<script>const fn218 = () => { hover:(p6) => {} }</script> /*218*/
+const s219 = 'hover:(p-1 p-2)' /*219*/
+hover:(content-['a b'] p-2) /*220*/
+hover:(content-["a b"] p-2) /*221*/
+[&[data-x="a b"]]:(p-1 m-2) /*222*/
+sm:hover:(dark:(p-1 text-red) m-2) /*223*/
+a-(b c-(d e f)) /*224*/
+[&[[data-deep=b]]]:(p-1 p-2) /*225*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*226*/
+<div class="word227.replace(/-(w)/g)" /> /*227*/
+const arrow228 = (hover:(p-1)) => p /*228*/
+hover:(p-1) => {} /*229*/
+hover:( /*230*/
+hover:(p-1 p-2 /*231*/
+x:(content-['a\' b'] p-2) /*232*/
+x:(content-["a\" b"] p-2) /*233*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*234*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*235*/
+a:b:(c d) /*236*/
+a-:(b c) /*237*/
+hover:(p-1	abc	p-2) /*238*/
+hover:(
+p-1
+p-2
+) /*239*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*240*/
+prefix: a-(~ b c) /*241*/
+hover:(bg-[url('http://x242/a_b.png')] p-1) /*242*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*243*/
+foo:(bar:(baz:(p-1 p-2))) /*244*/
+[x:(pq)]hover:(p-1 p-2) /*245*/
+:hover:(p-1 p-2) /*246*/
+hover:(　p-1 p-2　) /*247*/
+hover:(p-8 m-3) /*248*/
+<script>const fn249 = () => { hover:(p6) => {} }</script> /*249*/
+const s250 = 'hover:(p-1 p-2)' /*250*/
+hover:(content-['a b'] p-2) /*251*/
+hover:(content-["a b"] p-2) /*252*/
+[&[data-x="a b"]]:(p-1 m-2) /*253*/
+sm:hover:(dark:(p-1 text-red) m-2) /*254*/
+a-(b c-(d e f)) /*255*/
+[&[[data-deep=b]]]:(p-1 p-2) /*256*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*257*/
+<div class="word258.replace(/-(w)/g)" /> /*258*/
+const arrow259 = (hover:(p-1)) => p /*259*/
+hover:(p-1) => {} /*260*/
+hover:( /*261*/
+hover:(p-1 p-2 /*262*/
+x:(content-['a\' b'] p-2) /*263*/
+x:(content-["a\" b"] p-2) /*264*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*265*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*266*/
+a:b:(c d) /*267*/
+a-:(b c) /*268*/
+hover:(p-1	abc	p-2) /*269*/
+hover:(
+p-1
+p-2
+) /*270*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*271*/
+prefix: a-(~ b c) /*272*/
+hover:(bg-[url('http://x273/a_b.png')] p-1) /*273*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*274*/
+foo:(bar:(baz:(p-1 p-2))) /*275*/
+[x:(pq)]hover:(p-1 p-2) /*276*/
+:hover:(p-1 p-2) /*277*/
+hover:(　p-1 p-2　) /*278*/
+hover:(p-9 m-6) /*279*/
+<script>const fn280 = () => { hover:(p6) => {} }</script> /*280*/
+const s281 = 'hover:(p-1 p-2)' /*281*/
+hover:(content-['a b'] p-2) /*282*/
+hover:(content-["a b"] p-2) /*283*/
+[&[data-x="a b"]]:(p-1 m-2) /*284*/
+sm:hover:(dark:(p-1 text-red) m-2) /*285*/
+a-(b c-(d e f)) /*286*/
+[&[[data-deep=b]]]:(p-1 p-2) /*287*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*288*/
+<div class="word289.replace(/-(w)/g)" /> /*289*/
+const arrow290 = (hover:(p-1)) => p /*290*/
+hover:(p-1) => {} /*291*/
+hover:( /*292*/
+hover:(p-1 p-2 /*293*/
+x:(content-['a\' b'] p-2) /*294*/
+x:(content-["a\" b"] p-2) /*295*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*296*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*297*/
+a:b:(c d) /*298*/
+a-:(b c) /*299*/
+hover:(p-1	abc	p-2) /*300*/
+hover:(
+p-1
+p-2
+) /*301*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*302*/
+prefix: a-(~ b c) /*303*/
+hover:(bg-[url('http://x304/a_b.png')] p-1) /*304*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*305*/
+foo:(bar:(baz:(p-1 p-2))) /*306*/
+[x:(pq)]hover:(p-1 p-2) /*307*/
+:hover:(p-1 p-2) /*308*/
+hover:(　p-1 p-2　) /*309*/
+hover:(p-0 m-2) /*310*/
+<script>const fn311 = () => { hover:(p6) => {} }</script> /*311*/
+const s312 = 'hover:(p-1 p-2)' /*312*/
+hover:(content-['a b'] p-2) /*313*/
+hover:(content-["a b"] p-2) /*314*/
+[&[data-x="a b"]]:(p-1 m-2) /*315*/
+sm:hover:(dark:(p-1 text-red) m-2) /*316*/
+a-(b c-(d e f)) /*317*/
+[&[[data-deep=b]]]:(p-1 p-2) /*318*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*319*/
+<div class="word320.replace(/-(w)/g)" /> /*320*/
+const arrow321 = (hover:(p-1)) => p /*321*/
+hover:(p-1) => {} /*322*/
+hover:( /*323*/
+hover:(p-1 p-2 /*324*/
+x:(content-['a\' b'] p-2) /*325*/
+x:(content-["a\" b"] p-2) /*326*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*327*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*328*/
+a:b:(c d) /*329*/
+a-:(b c) /*330*/
+hover:(p-1	abc	p-2) /*331*/
+hover:(
+p-1
+p-2
+) /*332*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*333*/
+prefix: a-(~ b c) /*334*/
+hover:(bg-[url('http://x335/a_b.png')] p-1) /*335*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*336*/
+foo:(bar:(baz:(p-1 p-2))) /*337*/
+[x:(pq)]hover:(p-1 p-2) /*338*/
+:hover:(p-1 p-2) /*339*/
+hover:(　p-1 p-2　) /*340*/
+hover:(p-1 m-5) /*341*/
+<script>const fn342 = () => { hover:(p6) => {} }</script> /*342*/
+const s343 = 'hover:(p-1 p-2)' /*343*/
+hover:(content-['a b'] p-2) /*344*/
+hover:(content-["a b"] p-2) /*345*/
+[&[data-x="a b"]]:(p-1 m-2) /*346*/
+sm:hover:(dark:(p-1 text-red) m-2) /*347*/
+a-(b c-(d e f)) /*348*/
+[&[[data-deep=b]]]:(p-1 p-2) /*349*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*350*/
+<div class="word351.replace(/-(w)/g)" /> /*351*/
+const arrow352 = (hover:(p-1)) => p /*352*/
+hover:(p-1) => {} /*353*/
+hover:( /*354*/
+hover:(p-1 p-2 /*355*/
+x:(content-['a\' b'] p-2) /*356*/
+x:(content-["a\" b"] p-2) /*357*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*358*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*359*/
+a:b:(c d) /*360*/
+a-:(b c) /*361*/
+hover:(p-1	abc	p-2) /*362*/
+hover:(
+p-1
+p-2
+) /*363*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*364*/
+prefix: a-(~ b c) /*365*/
+hover:(bg-[url('http://x366/a_b.png')] p-1) /*366*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*367*/
+foo:(bar:(baz:(p-1 p-2))) /*368*/
+[x:(pq)]hover:(p-1 p-2) /*369*/
+:hover:(p-1 p-2) /*370*/
+hover:(　p-1 p-2　) /*371*/
+hover:(p-2 m-1) /*372*/
+<script>const fn373 = () => { hover:(p6) => {} }</script> /*373*/
+const s374 = 'hover:(p-1 p-2)' /*374*/
+hover:(content-['a b'] p-2) /*375*/
+hover:(content-["a b"] p-2) /*376*/
+[&[data-x="a b"]]:(p-1 m-2) /*377*/
+sm:hover:(dark:(p-1 text-red) m-2) /*378*/
+a-(b c-(d e f)) /*379*/
+[&[[data-deep=b]]]:(p-1 p-2) /*380*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*381*/
+<div class="word382.replace(/-(w)/g)" /> /*382*/
+const arrow383 = (hover:(p-1)) => p /*383*/
+hover:(p-1) => {} /*384*/
+hover:( /*385*/
+hover:(p-1 p-2 /*386*/
+x:(content-['a\' b'] p-2) /*387*/
+x:(content-["a\" b"] p-2) /*388*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*389*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*390*/
+a:b:(c d) /*391*/
+a-:(b c) /*392*/
+hover:(p-1	abc	p-2) /*393*/
+hover:(
+p-1
+p-2
+) /*394*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*395*/
+prefix: a-(~ b c) /*396*/
+hover:(bg-[url('http://x397/a_b.png')] p-1) /*397*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*398*/
+foo:(bar:(baz:(p-1 p-2))) /*399*/
+[x:(pq)]hover:(p-1 p-2) /*400*/
+:hover:(p-1 p-2) /*401*/
+hover:(　p-1 p-2　) /*402*/
+hover:(p-3 m-4) /*403*/
+<script>const fn404 = () => { hover:(p6) => {} }</script> /*404*/
+const s405 = 'hover:(p-1 p-2)' /*405*/
+hover:(content-['a b'] p-2) /*406*/
+hover:(content-["a b"] p-2) /*407*/
+[&[data-x="a b"]]:(p-1 m-2) /*408*/
+sm:hover:(dark:(p-1 text-red) m-2) /*409*/
+a-(b c-(d e f)) /*410*/
+[&[[data-deep=b]]]:(p-1 p-2) /*411*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*412*/
+<div class="word413.replace(/-(w)/g)" /> /*413*/
+const arrow414 = (hover:(p-1)) => p /*414*/
+hover:(p-1) => {} /*415*/
+hover:( /*416*/
+hover:(p-1 p-2 /*417*/
+x:(content-['a\' b'] p-2) /*418*/
+x:(content-["a\" b"] p-2) /*419*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*420*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*421*/
+a:b:(c d) /*422*/
+a-:(b c) /*423*/
+hover:(p-1	abc	p-2) /*424*/
+hover:(
+p-1
+p-2
+) /*425*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*426*/
+prefix: a-(~ b c) /*427*/
+hover:(bg-[url('http://x428/a_b.png')] p-1) /*428*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*429*/
+foo:(bar:(baz:(p-1 p-2))) /*430*/
+[x:(pq)]hover:(p-1 p-2) /*431*/
+:hover:(p-1 p-2) /*432*/
+hover:(　p-1 p-2　) /*433*/
+hover:(p-4 m-0) /*434*/
+<script>const fn435 = () => { hover:(p6) => {} }</script> /*435*/
+const s436 = 'hover:(p-1 p-2)' /*436*/
+hover:(content-['a b'] p-2) /*437*/
+hover:(content-["a b"] p-2) /*438*/
+[&[data-x="a b"]]:(p-1 m-2) /*439*/
+sm:hover:(dark:(p-1 text-red) m-2) /*440*/
+a-(b c-(d e f)) /*441*/
+[&[[data-deep=b]]]:(p-1 p-2) /*442*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*443*/
+<div class="word444.replace(/-(w)/g)" /> /*444*/
+const arrow445 = (hover:(p-1)) => p /*445*/
+hover:(p-1) => {} /*446*/
+hover:( /*447*/
+hover:(p-1 p-2 /*448*/
+x:(content-['a\' b'] p-2) /*449*/
+x:(content-["a\" b"] p-2) /*450*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*451*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*452*/
+a:b:(c d) /*453*/
+a-:(b c) /*454*/
+hover:(p-1	abc	p-2) /*455*/
+hover:(
+p-1
+p-2
+) /*456*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*457*/
+prefix: a-(~ b c) /*458*/
+hover:(bg-[url('http://x459/a_b.png')] p-1) /*459*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*460*/
+foo:(bar:(baz:(p-1 p-2))) /*461*/
+[x:(pq)]hover:(p-1 p-2) /*462*/
+:hover:(p-1 p-2) /*463*/
+hover:(　p-1 p-2　) /*464*/
+hover:(p-5 m-3) /*465*/
+<script>const fn466 = () => { hover:(p6) => {} }</script> /*466*/
+const s467 = 'hover:(p-1 p-2)' /*467*/
+hover:(content-['a b'] p-2) /*468*/
+hover:(content-["a b"] p-2) /*469*/
+[&[data-x="a b"]]:(p-1 m-2) /*470*/
+sm:hover:(dark:(p-1 text-red) m-2) /*471*/
+a-(b c-(d e f)) /*472*/
+[&[[data-deep=b]]]:(p-1 p-2) /*473*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*474*/
+<div class="word475.replace(/-(w)/g)" /> /*475*/
+const arrow476 = (hover:(p-1)) => p /*476*/
+hover:(p-1) => {} /*477*/
+hover:( /*478*/
+hover:(p-1 p-2 /*479*/
+x:(content-['a\' b'] p-2) /*480*/
+x:(content-["a\" b"] p-2) /*481*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*482*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*483*/
+a:b:(c d) /*484*/
+a-:(b c) /*485*/
+hover:(p-1	abc	p-2) /*486*/
+hover:(
+p-1
+p-2
+) /*487*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*488*/
+prefix: a-(~ b c) /*489*/
+hover:(bg-[url('http://x490/a_b.png')] p-1) /*490*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*491*/
+foo:(bar:(baz:(p-1 p-2))) /*492*/
+[x:(pq)]hover:(p-1 p-2) /*493*/
+:hover:(p-1 p-2) /*494*/
+hover:(　p-1 p-2　) /*495*/
+hover:(p-6 m-6) /*496*/
+<script>const fn497 = () => { hover:(p6) => {} }</script> /*497*/
+const s498 = 'hover:(p-1 p-2)' /*498*/
+hover:(content-['a b'] p-2) /*499*/
+hover:(content-["a b"] p-2) /*500*/
+[&[data-x="a b"]]:(p-1 m-2) /*501*/
+sm:hover:(dark:(p-1 text-red) m-2) /*502*/
+a-(b c-(d e f)) /*503*/
+[&[[data-deep=b]]]:(p-1 p-2) /*504*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*505*/
+<div class="word506.replace(/-(w)/g)" /> /*506*/
+const arrow507 = (hover:(p-1)) => p /*507*/
+hover:(p-1) => {} /*508*/
+hover:( /*509*/
+hover:(p-1 p-2 /*510*/
+x:(content-['a\' b'] p-2) /*511*/
+x:(content-["a\" b"] p-2) /*512*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*513*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*514*/
+a:b:(c d) /*515*/
+a-:(b c) /*516*/
+hover:(p-1	abc	p-2) /*517*/
+hover:(
+p-1
+p-2
+) /*518*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*519*/
+prefix: a-(~ b c) /*520*/
+hover:(bg-[url('http://x521/a_b.png')] p-1) /*521*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*522*/
+foo:(bar:(baz:(p-1 p-2))) /*523*/
+[x:(pq)]hover:(p-1 p-2) /*524*/
+:hover:(p-1 p-2) /*525*/
+hover:(　p-1 p-2　) /*526*/
+hover:(p-7 m-2) /*527*/
+<script>const fn528 = () => { hover:(p6) => {} }</script> /*528*/
+const s529 = 'hover:(p-1 p-2)' /*529*/
+hover:(content-['a b'] p-2) /*530*/
+hover:(content-["a b"] p-2) /*531*/
+[&[data-x="a b"]]:(p-1 m-2) /*532*/
+sm:hover:(dark:(p-1 text-red) m-2) /*533*/
+a-(b c-(d e f)) /*534*/
+[&[[data-deep=b]]]:(p-1 p-2) /*535*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*536*/
+<div class="word537.replace(/-(w)/g)" /> /*537*/
+const arrow538 = (hover:(p-1)) => p /*538*/
+hover:(p-1) => {} /*539*/
+hover:( /*540*/
+hover:(p-1 p-2 /*541*/
+x:(content-['a\' b'] p-2) /*542*/
+x:(content-["a\" b"] p-2) /*543*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*544*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*545*/
+a:b:(c d) /*546*/
+a-:(b c) /*547*/
+hover:(p-1	abc	p-2) /*548*/
+hover:(
+p-1
+p-2
+) /*549*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*550*/
+prefix: a-(~ b c) /*551*/
+hover:(bg-[url('http://x552/a_b.png')] p-1) /*552*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*553*/
+foo:(bar:(baz:(p-1 p-2))) /*554*/
+[x:(pq)]hover:(p-1 p-2) /*555*/
+:hover:(p-1 p-2) /*556*/
+hover:(　p-1 p-2　) /*557*/
+hover:(p-8 m-5) /*558*/
+<script>const fn559 = () => { hover:(p6) => {} }</script> /*559*/
+const s560 = 'hover:(p-1 p-2)' /*560*/
+hover:(content-['a b'] p-2) /*561*/
+hover:(content-["a b"] p-2) /*562*/
+[&[data-x="a b"]]:(p-1 m-2) /*563*/
+sm:hover:(dark:(p-1 text-red) m-2) /*564*/
+a-(b c-(d e f)) /*565*/
+[&[[data-deep=b]]]:(p-1 p-2) /*566*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*567*/
+<div class="word568.replace(/-(w)/g)" /> /*568*/
+const arrow569 = (hover:(p-1)) => p /*569*/
+hover:(p-1) => {} /*570*/
+hover:( /*571*/
+hover:(p-1 p-2 /*572*/
+x:(content-['a\' b'] p-2) /*573*/
+x:(content-["a\" b"] p-2) /*574*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*575*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*576*/
+a:b:(c d) /*577*/
+a-:(b c) /*578*/
+hover:(p-1	abc	p-2) /*579*/
+hover:(
+p-1
+p-2
+) /*580*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*581*/
+prefix: a-(~ b c) /*582*/
+hover:(bg-[url('http://x583/a_b.png')] p-1) /*583*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*584*/
+foo:(bar:(baz:(p-1 p-2))) /*585*/
+[x:(pq)]hover:(p-1 p-2) /*586*/
+:hover:(p-1 p-2) /*587*/
+hover:(　p-1 p-2　) /*588*/
+hover:(p-9 m-1) /*589*/
+<script>const fn590 = () => { hover:(p6) => {} }</script> /*590*/
+const s591 = 'hover:(p-1 p-2)' /*591*/
+hover:(content-['a b'] p-2) /*592*/
+hover:(content-["a b"] p-2) /*593*/
+[&[data-x="a b"]]:(p-1 m-2) /*594*/
+sm:hover:(dark:(p-1 text-red) m-2) /*595*/
+a-(b c-(d e f)) /*596*/
+[&[[data-deep=b]]]:(p-1 p-2) /*597*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*598*/
+<div class="word599.replace(/-(w)/g)" /> /*599*/
+const arrow600 = (hover:(p-1)) => p /*600*/
+hover:(p-1) => {} /*601*/
+hover:( /*602*/
+hover:(p-1 p-2 /*603*/
+x:(content-['a\' b'] p-2) /*604*/
+x:(content-["a\" b"] p-2) /*605*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*606*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*607*/
+a:b:(c d) /*608*/
+a-:(b c) /*609*/
+hover:(p-1	abc	p-2) /*610*/
+hover:(
+p-1
+p-2
+) /*611*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*612*/
+prefix: a-(~ b c) /*613*/
+hover:(bg-[url('http://x614/a_b.png')] p-1) /*614*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*615*/
+foo:(bar:(baz:(p-1 p-2))) /*616*/
+[x:(pq)]hover:(p-1 p-2) /*617*/
+:hover:(p-1 p-2) /*618*/
+hover:(　p-1 p-2　) /*619*/
+hover:(p-0 m-4) /*620*/
+<script>const fn621 = () => { hover:(p6) => {} }</script> /*621*/
+const s622 = 'hover:(p-1 p-2)' /*622*/
+hover:(content-['a b'] p-2) /*623*/
+hover:(content-["a b"] p-2) /*624*/
+[&[data-x="a b"]]:(p-1 m-2) /*625*/
+sm:hover:(dark:(p-1 text-red) m-2) /*626*/
+a-(b c-(d e f)) /*627*/
+[&[[data-deep=b]]]:(p-1 p-2) /*628*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*629*/
+<div class="word630.replace(/-(w)/g)" /> /*630*/
+const arrow631 = (hover:(p-1)) => p /*631*/
+hover:(p-1) => {} /*632*/
+hover:( /*633*/
+hover:(p-1 p-2 /*634*/
+x:(content-['a\' b'] p-2) /*635*/
+x:(content-["a\" b"] p-2) /*636*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*637*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*638*/
+a:b:(c d) /*639*/
+a-:(b c) /*640*/
+hover:(p-1	abc	p-2) /*641*/
+hover:(
+p-1
+p-2
+) /*642*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*643*/
+prefix: a-(~ b c) /*644*/
+hover:(bg-[url('http://x645/a_b.png')] p-1) /*645*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*646*/
+foo:(bar:(baz:(p-1 p-2))) /*647*/
+[x:(pq)]hover:(p-1 p-2) /*648*/
+:hover:(p-1 p-2) /*649*/
+hover:(　p-1 p-2　) /*650*/
+hover:(p-1 m-0) /*651*/
+<script>const fn652 = () => { hover:(p6) => {} }</script> /*652*/
+const s653 = 'hover:(p-1 p-2)' /*653*/
+hover:(content-['a b'] p-2) /*654*/
+hover:(content-["a b"] p-2) /*655*/
+[&[data-x="a b"]]:(p-1 m-2) /*656*/
+sm:hover:(dark:(p-1 text-red) m-2) /*657*/
+a-(b c-(d e f)) /*658*/
+[&[[data-deep=b]]]:(p-1 p-2) /*659*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*660*/
+<div class="word661.replace(/-(w)/g)" /> /*661*/
+const arrow662 = (hover:(p-1)) => p /*662*/
+hover:(p-1) => {} /*663*/
+hover:( /*664*/
+hover:(p-1 p-2 /*665*/
+x:(content-['a\' b'] p-2) /*666*/
+x:(content-["a\" b"] p-2) /*667*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*668*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*669*/
+a:b:(c d) /*670*/
+a-:(b c) /*671*/
+hover:(p-1	abc	p-2) /*672*/
+hover:(
+p-1
+p-2
+) /*673*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*674*/
+prefix: a-(~ b c) /*675*/
+hover:(bg-[url('http://x676/a_b.png')] p-1) /*676*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*677*/
+foo:(bar:(baz:(p-1 p-2))) /*678*/
+[x:(pq)]hover:(p-1 p-2) /*679*/
+:hover:(p-1 p-2) /*680*/
+hover:(　p-1 p-2　) /*681*/
+hover:(p-2 m-3) /*682*/
+<script>const fn683 = () => { hover:(p6) => {} }</script> /*683*/
+const s684 = 'hover:(p-1 p-2)' /*684*/
+hover:(content-['a b'] p-2) /*685*/
+hover:(content-["a b"] p-2) /*686*/
+[&[data-x="a b"]]:(p-1 m-2) /*687*/
+sm:hover:(dark:(p-1 text-red) m-2) /*688*/
+a-(b c-(d e f)) /*689*/
+[&[[data-deep=b]]]:(p-1 p-2) /*690*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*691*/
+<div class="word692.replace(/-(w)/g)" /> /*692*/
+const arrow693 = (hover:(p-1)) => p /*693*/
+hover:(p-1) => {} /*694*/
+hover:( /*695*/
+hover:(p-1 p-2 /*696*/
+x:(content-['a\' b'] p-2) /*697*/
+x:(content-["a\" b"] p-2) /*698*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*699*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*700*/
+a:b:(c d) /*701*/
+a-:(b c) /*702*/
+hover:(p-1	abc	p-2) /*703*/
+hover:(
+p-1
+p-2
+) /*704*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*705*/
+prefix: a-(~ b c) /*706*/
+hover:(bg-[url('http://x707/a_b.png')] p-1) /*707*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*708*/
+foo:(bar:(baz:(p-1 p-2))) /*709*/
+[x:(pq)]hover:(p-1 p-2) /*710*/
+:hover:(p-1 p-2) /*711*/
+hover:(　p-1 p-2　) /*712*/
+hover:(p-3 m-6) /*713*/
+<script>const fn714 = () => { hover:(p6) => {} }</script> /*714*/
+const s715 = 'hover:(p-1 p-2)' /*715*/
+hover:(content-['a b'] p-2) /*716*/
+hover:(content-["a b"] p-2) /*717*/
+[&[data-x="a b"]]:(p-1 m-2) /*718*/
+sm:hover:(dark:(p-1 text-red) m-2) /*719*/
+a-(b c-(d e f)) /*720*/
+[&[[data-deep=b]]]:(p-1 p-2) /*721*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*722*/
+<div class="word723.replace(/-(w)/g)" /> /*723*/
+const arrow724 = (hover:(p-1)) => p /*724*/
+hover:(p-1) => {} /*725*/
+hover:( /*726*/
+hover:(p-1 p-2 /*727*/
+x:(content-['a\' b'] p-2) /*728*/
+x:(content-["a\" b"] p-2) /*729*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*730*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*731*/
+a:b:(c d) /*732*/
+a-:(b c) /*733*/
+hover:(p-1	abc	p-2) /*734*/
+hover:(
+p-1
+p-2
+) /*735*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*736*/
+prefix: a-(~ b c) /*737*/
+hover:(bg-[url('http://x738/a_b.png')] p-1) /*738*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*739*/
+foo:(bar:(baz:(p-1 p-2))) /*740*/
+[x:(pq)]hover:(p-1 p-2) /*741*/
+:hover:(p-1 p-2) /*742*/
+hover:(　p-1 p-2　) /*743*/
+hover:(p-4 m-2) /*744*/
+<script>const fn745 = () => { hover:(p6) => {} }</script> /*745*/
+const s746 = 'hover:(p-1 p-2)' /*746*/
+hover:(content-['a b'] p-2) /*747*/
+hover:(content-["a b"] p-2) /*748*/
+[&[data-x="a b"]]:(p-1 m-2) /*749*/
+sm:hover:(dark:(p-1 text-red) m-2) /*750*/
+a-(b c-(d e f)) /*751*/
+[&[[data-deep=b]]]:(p-1 p-2) /*752*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*753*/
+<div class="word754.replace(/-(w)/g)" /> /*754*/
+const arrow755 = (hover:(p-1)) => p /*755*/
+hover:(p-1) => {} /*756*/
+hover:( /*757*/
+hover:(p-1 p-2 /*758*/
+x:(content-['a\' b'] p-2) /*759*/
+x:(content-["a\" b"] p-2) /*760*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*761*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*762*/
+a:b:(c d) /*763*/
+a-:(b c) /*764*/
+hover:(p-1	abc	p-2) /*765*/
+hover:(
+p-1
+p-2
+) /*766*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*767*/
+prefix: a-(~ b c) /*768*/
+hover:(bg-[url('http://x769/a_b.png')] p-1) /*769*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*770*/
+foo:(bar:(baz:(p-1 p-2))) /*771*/
+[x:(pq)]hover:(p-1 p-2) /*772*/
+:hover:(p-1 p-2) /*773*/
+hover:(　p-1 p-2　) /*774*/
+hover:(p-5 m-5) /*775*/
+<script>const fn776 = () => { hover:(p6) => {} }</script> /*776*/
+const s777 = 'hover:(p-1 p-2)' /*777*/
+hover:(content-['a b'] p-2) /*778*/
+hover:(content-["a b"] p-2) /*779*/
+[&[data-x="a b"]]:(p-1 m-2) /*780*/
+sm:hover:(dark:(p-1 text-red) m-2) /*781*/
+a-(b c-(d e f)) /*782*/
+[&[[data-deep=b]]]:(p-1 p-2) /*783*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*784*/
+<div class="word785.replace(/-(w)/g)" /> /*785*/
+const arrow786 = (hover:(p-1)) => p /*786*/
+hover:(p-1) => {} /*787*/
+hover:( /*788*/
+hover:(p-1 p-2 /*789*/
+x:(content-['a\' b'] p-2) /*790*/
+x:(content-["a\" b"] p-2) /*791*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*792*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*793*/
+a:b:(c d) /*794*/
+a-:(b c) /*795*/
+hover:(p-1	abc	p-2) /*796*/
+hover:(
+p-1
+p-2
+) /*797*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*798*/
+prefix: a-(~ b c) /*799*/
+hover:(bg-[url('http://x800/a_b.png')] p-1) /*800*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*801*/
+foo:(bar:(baz:(p-1 p-2))) /*802*/
+[x:(pq)]hover:(p-1 p-2) /*803*/
+:hover:(p-1 p-2) /*804*/
+hover:(　p-1 p-2　) /*805*/
+hover:(p-6 m-1) /*806*/
+<script>const fn807 = () => { hover:(p6) => {} }</script> /*807*/
+const s808 = 'hover:(p-1 p-2)' /*808*/
+hover:(content-['a b'] p-2) /*809*/
+hover:(content-["a b"] p-2) /*810*/
+[&[data-x="a b"]]:(p-1 m-2) /*811*/
+sm:hover:(dark:(p-1 text-red) m-2) /*812*/
+a-(b c-(d e f)) /*813*/
+[&[[data-deep=b]]]:(p-1 p-2) /*814*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*815*/
+<div class="word816.replace(/-(w)/g)" /> /*816*/
+const arrow817 = (hover:(p-1)) => p /*817*/
+hover:(p-1) => {} /*818*/
+hover:( /*819*/
+hover:(p-1 p-2 /*820*/
+x:(content-['a\' b'] p-2) /*821*/
+x:(content-["a\" b"] p-2) /*822*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*823*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*824*/
+a:b:(c d) /*825*/
+a-:(b c) /*826*/
+hover:(p-1	abc	p-2) /*827*/
+hover:(
+p-1
+p-2
+) /*828*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*829*/
+prefix: a-(~ b c) /*830*/
+hover:(bg-[url('http://x831/a_b.png')] p-1) /*831*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*832*/
+foo:(bar:(baz:(p-1 p-2))) /*833*/
+[x:(pq)]hover:(p-1 p-2) /*834*/
+:hover:(p-1 p-2) /*835*/
+hover:(　p-1 p-2　) /*836*/
+hover:(p-7 m-4) /*837*/
+<script>const fn838 = () => { hover:(p6) => {} }</script> /*838*/
+const s839 = 'hover:(p-1 p-2)' /*839*/
+hover:(content-['a b'] p-2) /*840*/
+hover:(content-["a b"] p-2) /*841*/
+[&[data-x="a b"]]:(p-1 m-2) /*842*/
+sm:hover:(dark:(p-1 text-red) m-2) /*843*/
+a-(b c-(d e f)) /*844*/
+[&[[data-deep=b]]]:(p-1 p-2) /*845*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*846*/
+<div class="word847.replace(/-(w)/g)" /> /*847*/
+const arrow848 = (hover:(p-1)) => p /*848*/
+hover:(p-1) => {} /*849*/
+hover:( /*850*/
+hover:(p-1 p-2 /*851*/
+x:(content-['a\' b'] p-2) /*852*/
+x:(content-["a\" b"] p-2) /*853*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*854*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*855*/
+a:b:(c d) /*856*/
+a-:(b c) /*857*/
+hover:(p-1	abc	p-2) /*858*/
+hover:(
+p-1
+p-2
+) /*859*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*860*/
+prefix: a-(~ b c) /*861*/
+hover:(bg-[url('http://x862/a_b.png')] p-1) /*862*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*863*/
+foo:(bar:(baz:(p-1 p-2))) /*864*/
+[x:(pq)]hover:(p-1 p-2) /*865*/
+:hover:(p-1 p-2) /*866*/
+hover:(　p-1 p-2　) /*867*/
+hover:(p-8 m-0) /*868*/
+<script>const fn869 = () => { hover:(p6) => {} }</script> /*869*/
+const s870 = 'hover:(p-1 p-2)' /*870*/
+hover:(content-['a b'] p-2) /*871*/
+hover:(content-["a b"] p-2) /*872*/
+[&[data-x="a b"]]:(p-1 m-2) /*873*/
+sm:hover:(dark:(p-1 text-red) m-2) /*874*/
+a-(b c-(d e f)) /*875*/
+[&[[data-deep=b]]]:(p-1 p-2) /*876*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*877*/
+<div class="word878.replace(/-(w)/g)" /> /*878*/
+const arrow879 = (hover:(p-1)) => p /*879*/
+hover:(p-1) => {} /*880*/
+hover:( /*881*/
+hover:(p-1 p-2 /*882*/
+x:(content-['a\' b'] p-2) /*883*/
+x:(content-["a\" b"] p-2) /*884*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*885*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*886*/
+a:b:(c d) /*887*/
+a-:(b c) /*888*/
+hover:(p-1	abc	p-2) /*889*/
+hover:(
+p-1
+p-2
+) /*890*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*891*/
+prefix: a-(~ b c) /*892*/
+hover:(bg-[url('http://x893/a_b.png')] p-1) /*893*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*894*/
+foo:(bar:(baz:(p-1 p-2))) /*895*/
+[x:(pq)]hover:(p-1 p-2) /*896*/
+:hover:(p-1 p-2) /*897*/
+hover:(　p-1 p-2　) /*898*/
+hover:(p-9 m-3) /*899*/
+<script>const fn900 = () => { hover:(p6) => {} }</script> /*900*/
+const s901 = 'hover:(p-1 p-2)' /*901*/
+hover:(content-['a b'] p-2) /*902*/
+hover:(content-["a b"] p-2) /*903*/
+[&[data-x="a b"]]:(p-1 m-2) /*904*/
+sm:hover:(dark:(p-1 text-red) m-2) /*905*/
+a-(b c-(d e f)) /*906*/
+[&[[data-deep=b]]]:(p-1 p-2) /*907*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*908*/
+<div class="word909.replace(/-(w)/g)" /> /*909*/
+const arrow910 = (hover:(p-1)) => p /*910*/
+hover:(p-1) => {} /*911*/
+hover:( /*912*/
+hover:(p-1 p-2 /*913*/
+x:(content-['a\' b'] p-2) /*914*/
+x:(content-["a\" b"] p-2) /*915*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*916*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*917*/
+a:b:(c d) /*918*/
+a-:(b c) /*919*/
+hover:(p-1	abc	p-2) /*920*/
+hover:(
+p-1
+p-2
+) /*921*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*922*/
+prefix: a-(~ b c) /*923*/
+hover:(bg-[url('http://x924/a_b.png')] p-1) /*924*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*925*/
+foo:(bar:(baz:(p-1 p-2))) /*926*/
+[x:(pq)]hover:(p-1 p-2) /*927*/
+:hover:(p-1 p-2) /*928*/
+hover:(　p-1 p-2　) /*929*/
+hover:(p-0 m-6) /*930*/
+<script>const fn931 = () => { hover:(p6) => {} }</script> /*931*/
+const s932 = 'hover:(p-1 p-2)' /*932*/
+hover:(content-['a b'] p-2) /*933*/
+hover:(content-["a b"] p-2) /*934*/
+[&[data-x="a b"]]:(p-1 m-2) /*935*/
+sm:hover:(dark:(p-1 text-red) m-2) /*936*/
+a-(b c-(d e f)) /*937*/
+[&[[data-deep=b]]]:(p-1 p-2) /*938*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*939*/
+<div class="word940.replace(/-(w)/g)" /> /*940*/
+const arrow941 = (hover:(p-1)) => p /*941*/
+hover:(p-1) => {} /*942*/
+hover:( /*943*/
+hover:(p-1 p-2 /*944*/
+x:(content-['a\' b'] p-2) /*945*/
+x:(content-["a\" b"] p-2) /*946*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*947*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*948*/
+a:b:(c d) /*949*/
+a-:(b c) /*950*/
+hover:(p-1	abc	p-2) /*951*/
+hover:(
+p-1
+p-2
+) /*952*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*953*/
+prefix: a-(~ b c) /*954*/
+hover:(bg-[url('http://x955/a_b.png')] p-1) /*955*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*956*/
+foo:(bar:(baz:(p-1 p-2))) /*957*/
+[x:(pq)]hover:(p-1 p-2) /*958*/
+:hover:(p-1 p-2) /*959*/
+hover:(　p-1 p-2　) /*960*/
+hover:(p-1 m-2) /*961*/
+<script>const fn962 = () => { hover:(p6) => {} }</script> /*962*/
+const s963 = 'hover:(p-1 p-2)' /*963*/
+hover:(content-['a b'] p-2) /*964*/
+hover:(content-["a b"] p-2) /*965*/
+[&[data-x="a b"]]:(p-1 m-2) /*966*/
+sm:hover:(dark:(p-1 text-red) m-2) /*967*/
+a-(b c-(d e f)) /*968*/
+[&[[data-deep=b]]]:(p-1 p-2) /*969*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*970*/
+<div class="word971.replace(/-(w)/g)" /> /*971*/
+const arrow972 = (hover:(p-1)) => p /*972*/
+hover:(p-1) => {} /*973*/
+hover:( /*974*/
+hover:(p-1 p-2 /*975*/
+x:(content-['a\' b'] p-2) /*976*/
+x:(content-["a\" b"] p-2) /*977*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*978*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*979*/
+a:b:(c d) /*980*/
+a-:(b c) /*981*/
+hover:(p-1	abc	p-2) /*982*/
+hover:(
+p-1
+p-2
+) /*983*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*984*/
+prefix: a-(~ b c) /*985*/
+hover:(bg-[url('http://x986/a_b.png')] p-1) /*986*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*987*/
+foo:(bar:(baz:(p-1 p-2))) /*988*/
+[x:(pq)]hover:(p-1 p-2) /*989*/
+:hover:(p-1 p-2) /*990*/
+hover:(　p-1 p-2　) /*991*/
+hover:(p-2 m-5) /*992*/
+<script>const fn993 = () => { hover:(p6) => {} }</script> /*993*/
+const s994 = 'hover:(p-1 p-2)' /*994*/
+hover:(content-['a b'] p-2) /*995*/
+hover:(content-["a b"] p-2) /*996*/
+[&[data-x="a b"]]:(p-1 m-2) /*997*/
+sm:hover:(dark:(p-1 text-red) m-2) /*998*/
+a-(b c-(d e f)) /*999*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1000*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1001*/
+<div class="word1002.replace(/-(w)/g)" /> /*1002*/
+const arrow1003 = (hover:(p-1)) => p /*1003*/
+hover:(p-1) => {} /*1004*/
+hover:( /*1005*/
+hover:(p-1 p-2 /*1006*/
+x:(content-['a\' b'] p-2) /*1007*/
+x:(content-["a\" b"] p-2) /*1008*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1009*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1010*/
+a:b:(c d) /*1011*/
+a-:(b c) /*1012*/
+hover:(p-1	abc	p-2) /*1013*/
+hover:(
+p-1
+p-2
+) /*1014*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1015*/
+prefix: a-(~ b c) /*1016*/
+hover:(bg-[url('http://x1017/a_b.png')] p-1) /*1017*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1018*/
+foo:(bar:(baz:(p-1 p-2))) /*1019*/
+[x:(pq)]hover:(p-1 p-2) /*1020*/
+:hover:(p-1 p-2) /*1021*/
+hover:(　p-1 p-2　) /*1022*/
+hover:(p-3 m-1) /*1023*/
+<script>const fn1024 = () => { hover:(p6) => {} }</script> /*1024*/
+const s1025 = 'hover:(p-1 p-2)' /*1025*/
+hover:(content-['a b'] p-2) /*1026*/
+hover:(content-["a b"] p-2) /*1027*/
+[&[data-x="a b"]]:(p-1 m-2) /*1028*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1029*/
+a-(b c-(d e f)) /*1030*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1031*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1032*/
+<div class="word1033.replace(/-(w)/g)" /> /*1033*/
+const arrow1034 = (hover:(p-1)) => p /*1034*/
+hover:(p-1) => {} /*1035*/
+hover:( /*1036*/
+hover:(p-1 p-2 /*1037*/
+x:(content-['a\' b'] p-2) /*1038*/
+x:(content-["a\" b"] p-2) /*1039*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1040*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1041*/
+a:b:(c d) /*1042*/
+a-:(b c) /*1043*/
+hover:(p-1	abc	p-2) /*1044*/
+hover:(
+p-1
+p-2
+) /*1045*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1046*/
+prefix: a-(~ b c) /*1047*/
+hover:(bg-[url('http://x1048/a_b.png')] p-1) /*1048*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1049*/
+foo:(bar:(baz:(p-1 p-2))) /*1050*/
+[x:(pq)]hover:(p-1 p-2) /*1051*/
+:hover:(p-1 p-2) /*1052*/
+hover:(　p-1 p-2　) /*1053*/
+hover:(p-4 m-4) /*1054*/
+<script>const fn1055 = () => { hover:(p6) => {} }</script> /*1055*/
+const s1056 = 'hover:(p-1 p-2)' /*1056*/
+hover:(content-['a b'] p-2) /*1057*/
+hover:(content-["a b"] p-2) /*1058*/
+[&[data-x="a b"]]:(p-1 m-2) /*1059*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1060*/
+a-(b c-(d e f)) /*1061*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1062*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1063*/
+<div class="word1064.replace(/-(w)/g)" /> /*1064*/
+const arrow1065 = (hover:(p-1)) => p /*1065*/
+hover:(p-1) => {} /*1066*/
+hover:( /*1067*/
+hover:(p-1 p-2 /*1068*/
+x:(content-['a\' b'] p-2) /*1069*/
+x:(content-["a\" b"] p-2) /*1070*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1071*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1072*/
+a:b:(c d) /*1073*/
+a-:(b c) /*1074*/
+hover:(p-1	abc	p-2) /*1075*/
+hover:(
+p-1
+p-2
+) /*1076*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1077*/
+prefix: a-(~ b c) /*1078*/
+hover:(bg-[url('http://x1079/a_b.png')] p-1) /*1079*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1080*/
+foo:(bar:(baz:(p-1 p-2))) /*1081*/
+[x:(pq)]hover:(p-1 p-2) /*1082*/
+:hover:(p-1 p-2) /*1083*/
+hover:(　p-1 p-2　) /*1084*/
+hover:(p-5 m-0) /*1085*/
+<script>const fn1086 = () => { hover:(p6) => {} }</script> /*1086*/
+const s1087 = 'hover:(p-1 p-2)' /*1087*/
+hover:(content-['a b'] p-2) /*1088*/
+hover:(content-["a b"] p-2) /*1089*/
+[&[data-x="a b"]]:(p-1 m-2) /*1090*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1091*/
+a-(b c-(d e f)) /*1092*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1093*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1094*/
+<div class="word1095.replace(/-(w)/g)" /> /*1095*/
+const arrow1096 = (hover:(p-1)) => p /*1096*/
+hover:(p-1) => {} /*1097*/
+hover:( /*1098*/
+hover:(p-1 p-2 /*1099*/
+x:(content-['a\' b'] p-2) /*1100*/
+x:(content-["a\" b"] p-2) /*1101*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1102*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1103*/
+a:b:(c d) /*1104*/
+a-:(b c) /*1105*/
+hover:(p-1	abc	p-2) /*1106*/
+hover:(
+p-1
+p-2
+) /*1107*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1108*/
+prefix: a-(~ b c) /*1109*/
+hover:(bg-[url('http://x1110/a_b.png')] p-1) /*1110*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1111*/
+foo:(bar:(baz:(p-1 p-2))) /*1112*/
+[x:(pq)]hover:(p-1 p-2) /*1113*/
+:hover:(p-1 p-2) /*1114*/
+hover:(　p-1 p-2　) /*1115*/
+hover:(p-6 m-3) /*1116*/
+<script>const fn1117 = () => { hover:(p6) => {} }</script> /*1117*/
+const s1118 = 'hover:(p-1 p-2)' /*1118*/
+hover:(content-['a b'] p-2) /*1119*/
+hover:(content-["a b"] p-2) /*1120*/
+[&[data-x="a b"]]:(p-1 m-2) /*1121*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1122*/
+a-(b c-(d e f)) /*1123*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1124*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1125*/
+<div class="word1126.replace(/-(w)/g)" /> /*1126*/
+const arrow1127 = (hover:(p-1)) => p /*1127*/
+hover:(p-1) => {} /*1128*/
+hover:( /*1129*/
+hover:(p-1 p-2 /*1130*/
+x:(content-['a\' b'] p-2) /*1131*/
+x:(content-["a\" b"] p-2) /*1132*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1133*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1134*/
+a:b:(c d) /*1135*/
+a-:(b c) /*1136*/
+hover:(p-1	abc	p-2) /*1137*/
+hover:(
+p-1
+p-2
+) /*1138*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1139*/
+prefix: a-(~ b c) /*1140*/
+hover:(bg-[url('http://x1141/a_b.png')] p-1) /*1141*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1142*/
+foo:(bar:(baz:(p-1 p-2))) /*1143*/
+[x:(pq)]hover:(p-1 p-2) /*1144*/
+:hover:(p-1 p-2) /*1145*/
+hover:(　p-1 p-2　) /*1146*/
+hover:(p-7 m-6) /*1147*/
+<script>const fn1148 = () => { hover:(p6) => {} }</script> /*1148*/
+const s1149 = 'hover:(p-1 p-2)' /*1149*/
+hover:(content-['a b'] p-2) /*1150*/
+hover:(content-["a b"] p-2) /*1151*/
+[&[data-x="a b"]]:(p-1 m-2) /*1152*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1153*/
+a-(b c-(d e f)) /*1154*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1155*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1156*/
+<div class="word1157.replace(/-(w)/g)" /> /*1157*/
+const arrow1158 = (hover:(p-1)) => p /*1158*/
+hover:(p-1) => {} /*1159*/
+hover:( /*1160*/
+hover:(p-1 p-2 /*1161*/
+x:(content-['a\' b'] p-2) /*1162*/
+x:(content-["a\" b"] p-2) /*1163*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1164*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1165*/
+a:b:(c d) /*1166*/
+a-:(b c) /*1167*/
+hover:(p-1	abc	p-2) /*1168*/
+hover:(
+p-1
+p-2
+) /*1169*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1170*/
+prefix: a-(~ b c) /*1171*/
+hover:(bg-[url('http://x1172/a_b.png')] p-1) /*1172*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1173*/
+foo:(bar:(baz:(p-1 p-2))) /*1174*/
+[x:(pq)]hover:(p-1 p-2) /*1175*/
+:hover:(p-1 p-2) /*1176*/
+hover:(　p-1 p-2　) /*1177*/
+hover:(p-8 m-2) /*1178*/
+<script>const fn1179 = () => { hover:(p6) => {} }</script> /*1179*/
+const s1180 = 'hover:(p-1 p-2)' /*1180*/
+hover:(content-['a b'] p-2) /*1181*/
+hover:(content-["a b"] p-2) /*1182*/
+[&[data-x="a b"]]:(p-1 m-2) /*1183*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1184*/
+a-(b c-(d e f)) /*1185*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1186*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1187*/
+<div class="word1188.replace(/-(w)/g)" /> /*1188*/
+const arrow1189 = (hover:(p-1)) => p /*1189*/
+hover:(p-1) => {} /*1190*/
+hover:( /*1191*/
+hover:(p-1 p-2 /*1192*/
+x:(content-['a\' b'] p-2) /*1193*/
+x:(content-["a\" b"] p-2) /*1194*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1195*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1196*/
+a:b:(c d) /*1197*/
+a-:(b c) /*1198*/
+hover:(p-1	abc	p-2) /*1199*/
+hover:(
+p-1
+p-2
+) /*1200*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1201*/
+prefix: a-(~ b c) /*1202*/
+hover:(bg-[url('http://x1203/a_b.png')] p-1) /*1203*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1204*/
+foo:(bar:(baz:(p-1 p-2))) /*1205*/
+[x:(pq)]hover:(p-1 p-2) /*1206*/
+:hover:(p-1 p-2) /*1207*/
+hover:(　p-1 p-2　) /*1208*/
+hover:(p-9 m-5) /*1209*/
+<script>const fn1210 = () => { hover:(p6) => {} }</script> /*1210*/
+const s1211 = 'hover:(p-1 p-2)' /*1211*/
+hover:(content-['a b'] p-2) /*1212*/
+hover:(content-["a b"] p-2) /*1213*/
+[&[data-x="a b"]]:(p-1 m-2) /*1214*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1215*/
+a-(b c-(d e f)) /*1216*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1217*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1218*/
+<div class="word1219.replace(/-(w)/g)" /> /*1219*/
+const arrow1220 = (hover:(p-1)) => p /*1220*/
+hover:(p-1) => {} /*1221*/
+hover:( /*1222*/
+hover:(p-1 p-2 /*1223*/
+x:(content-['a\' b'] p-2) /*1224*/
+x:(content-["a\" b"] p-2) /*1225*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1226*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1227*/
+a:b:(c d) /*1228*/
+a-:(b c) /*1229*/
+hover:(p-1	abc	p-2) /*1230*/
+hover:(
+p-1
+p-2
+) /*1231*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1232*/
+prefix: a-(~ b c) /*1233*/
+hover:(bg-[url('http://x1234/a_b.png')] p-1) /*1234*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1235*/
+foo:(bar:(baz:(p-1 p-2))) /*1236*/
+[x:(pq)]hover:(p-1 p-2) /*1237*/
+:hover:(p-1 p-2) /*1238*/
+hover:(　p-1 p-2　) /*1239*/
+hover:(p-0 m-1) /*1240*/
+<script>const fn1241 = () => { hover:(p6) => {} }</script> /*1241*/
+const s1242 = 'hover:(p-1 p-2)' /*1242*/
+hover:(content-['a b'] p-2) /*1243*/
+hover:(content-["a b"] p-2) /*1244*/
+[&[data-x="a b"]]:(p-1 m-2) /*1245*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1246*/
+a-(b c-(d e f)) /*1247*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1248*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1249*/
+<div class="word1250.replace(/-(w)/g)" /> /*1250*/
+const arrow1251 = (hover:(p-1)) => p /*1251*/
+hover:(p-1) => {} /*1252*/
+hover:( /*1253*/
+hover:(p-1 p-2 /*1254*/
+x:(content-['a\' b'] p-2) /*1255*/
+x:(content-["a\" b"] p-2) /*1256*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1257*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1258*/
+a:b:(c d) /*1259*/
+a-:(b c) /*1260*/
+hover:(p-1	abc	p-2) /*1261*/
+hover:(
+p-1
+p-2
+) /*1262*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1263*/
+prefix: a-(~ b c) /*1264*/
+hover:(bg-[url('http://x1265/a_b.png')] p-1) /*1265*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1266*/
+foo:(bar:(baz:(p-1 p-2))) /*1267*/
+[x:(pq)]hover:(p-1 p-2) /*1268*/
+:hover:(p-1 p-2) /*1269*/
+hover:(　p-1 p-2　) /*1270*/
+hover:(p-1 m-4) /*1271*/
+<script>const fn1272 = () => { hover:(p6) => {} }</script> /*1272*/
+const s1273 = 'hover:(p-1 p-2)' /*1273*/
+hover:(content-['a b'] p-2) /*1274*/
+hover:(content-["a b"] p-2) /*1275*/
+[&[data-x="a b"]]:(p-1 m-2) /*1276*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1277*/
+a-(b c-(d e f)) /*1278*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1279*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1280*/
+<div class="word1281.replace(/-(w)/g)" /> /*1281*/
+const arrow1282 = (hover:(p-1)) => p /*1282*/
+hover:(p-1) => {} /*1283*/
+hover:( /*1284*/
+hover:(p-1 p-2 /*1285*/
+x:(content-['a\' b'] p-2) /*1286*/
+x:(content-["a\" b"] p-2) /*1287*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1288*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1289*/
+a:b:(c d) /*1290*/
+a-:(b c) /*1291*/
+hover:(p-1	abc	p-2) /*1292*/
+hover:(
+p-1
+p-2
+) /*1293*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1294*/
+prefix: a-(~ b c) /*1295*/
+hover:(bg-[url('http://x1296/a_b.png')] p-1) /*1296*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1297*/
+foo:(bar:(baz:(p-1 p-2))) /*1298*/
+[x:(pq)]hover:(p-1 p-2) /*1299*/
+:hover:(p-1 p-2) /*1300*/
+hover:(　p-1 p-2　) /*1301*/
+hover:(p-2 m-0) /*1302*/
+<script>const fn1303 = () => { hover:(p6) => {} }</script> /*1303*/
+const s1304 = 'hover:(p-1 p-2)' /*1304*/
+hover:(content-['a b'] p-2) /*1305*/
+hover:(content-["a b"] p-2) /*1306*/
+[&[data-x="a b"]]:(p-1 m-2) /*1307*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1308*/
+a-(b c-(d e f)) /*1309*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1310*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1311*/
+<div class="word1312.replace(/-(w)/g)" /> /*1312*/
+const arrow1313 = (hover:(p-1)) => p /*1313*/
+hover:(p-1) => {} /*1314*/
+hover:( /*1315*/
+hover:(p-1 p-2 /*1316*/
+x:(content-['a\' b'] p-2) /*1317*/
+x:(content-["a\" b"] p-2) /*1318*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1319*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1320*/
+a:b:(c d) /*1321*/
+a-:(b c) /*1322*/
+hover:(p-1	abc	p-2) /*1323*/
+hover:(
+p-1
+p-2
+) /*1324*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1325*/
+prefix: a-(~ b c) /*1326*/
+hover:(bg-[url('http://x1327/a_b.png')] p-1) /*1327*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1328*/
+foo:(bar:(baz:(p-1 p-2))) /*1329*/
+[x:(pq)]hover:(p-1 p-2) /*1330*/
+:hover:(p-1 p-2) /*1331*/
+hover:(　p-1 p-2　) /*1332*/
+hover:(p-3 m-3) /*1333*/
+<script>const fn1334 = () => { hover:(p6) => {} }</script> /*1334*/
+const s1335 = 'hover:(p-1 p-2)' /*1335*/
+hover:(content-['a b'] p-2) /*1336*/
+hover:(content-["a b"] p-2) /*1337*/
+[&[data-x="a b"]]:(p-1 m-2) /*1338*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1339*/
+a-(b c-(d e f)) /*1340*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1341*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1342*/
+<div class="word1343.replace(/-(w)/g)" /> /*1343*/
+const arrow1344 = (hover:(p-1)) => p /*1344*/
+hover:(p-1) => {} /*1345*/
+hover:( /*1346*/
+hover:(p-1 p-2 /*1347*/
+x:(content-['a\' b'] p-2) /*1348*/
+x:(content-["a\" b"] p-2) /*1349*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1350*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1351*/
+a:b:(c d) /*1352*/
+a-:(b c) /*1353*/
+hover:(p-1	abc	p-2) /*1354*/
+hover:(
+p-1
+p-2
+) /*1355*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1356*/
+prefix: a-(~ b c) /*1357*/
+hover:(bg-[url('http://x1358/a_b.png')] p-1) /*1358*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1359*/
+foo:(bar:(baz:(p-1 p-2))) /*1360*/
+[x:(pq)]hover:(p-1 p-2) /*1361*/
+:hover:(p-1 p-2) /*1362*/
+hover:(　p-1 p-2　) /*1363*/
+hover:(p-4 m-6) /*1364*/
+<script>const fn1365 = () => { hover:(p6) => {} }</script> /*1365*/
+const s1366 = 'hover:(p-1 p-2)' /*1366*/
+hover:(content-['a b'] p-2) /*1367*/
+hover:(content-["a b"] p-2) /*1368*/
+[&[data-x="a b"]]:(p-1 m-2) /*1369*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1370*/
+a-(b c-(d e f)) /*1371*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1372*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1373*/
+<div class="word1374.replace(/-(w)/g)" /> /*1374*/
+const arrow1375 = (hover:(p-1)) => p /*1375*/
+hover:(p-1) => {} /*1376*/
+hover:( /*1377*/
+hover:(p-1 p-2 /*1378*/
+x:(content-['a\' b'] p-2) /*1379*/
+x:(content-["a\" b"] p-2) /*1380*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1381*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1382*/
+a:b:(c d) /*1383*/
+a-:(b c) /*1384*/
+hover:(p-1	abc	p-2) /*1385*/
+hover:(
+p-1
+p-2
+) /*1386*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1387*/
+prefix: a-(~ b c) /*1388*/
+hover:(bg-[url('http://x1389/a_b.png')] p-1) /*1389*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1390*/
+foo:(bar:(baz:(p-1 p-2))) /*1391*/
+[x:(pq)]hover:(p-1 p-2) /*1392*/
+:hover:(p-1 p-2) /*1393*/
+hover:(　p-1 p-2　) /*1394*/
+hover:(p-5 m-2) /*1395*/
+<script>const fn1396 = () => { hover:(p6) => {} }</script> /*1396*/
+const s1397 = 'hover:(p-1 p-2)' /*1397*/
+hover:(content-['a b'] p-2) /*1398*/
+hover:(content-["a b"] p-2) /*1399*/
+[&[data-x="a b"]]:(p-1 m-2) /*1400*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1401*/
+a-(b c-(d e f)) /*1402*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1403*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1404*/
+<div class="word1405.replace(/-(w)/g)" /> /*1405*/
+const arrow1406 = (hover:(p-1)) => p /*1406*/
+hover:(p-1) => {} /*1407*/
+hover:( /*1408*/
+hover:(p-1 p-2 /*1409*/
+x:(content-['a\' b'] p-2) /*1410*/
+x:(content-["a\" b"] p-2) /*1411*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1412*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1413*/
+a:b:(c d) /*1414*/
+a-:(b c) /*1415*/
+hover:(p-1	abc	p-2) /*1416*/
+hover:(
+p-1
+p-2
+) /*1417*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1418*/
+prefix: a-(~ b c) /*1419*/
+hover:(bg-[url('http://x1420/a_b.png')] p-1) /*1420*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1421*/
+foo:(bar:(baz:(p-1 p-2))) /*1422*/
+[x:(pq)]hover:(p-1 p-2) /*1423*/
+:hover:(p-1 p-2) /*1424*/
+hover:(　p-1 p-2　) /*1425*/
+hover:(p-6 m-5) /*1426*/
+<script>const fn1427 = () => { hover:(p6) => {} }</script> /*1427*/
+const s1428 = 'hover:(p-1 p-2)' /*1428*/
+hover:(content-['a b'] p-2) /*1429*/
+hover:(content-["a b"] p-2) /*1430*/
+[&[data-x="a b"]]:(p-1 m-2) /*1431*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1432*/
+a-(b c-(d e f)) /*1433*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1434*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1435*/
+<div class="word1436.replace(/-(w)/g)" /> /*1436*/
+const arrow1437 = (hover:(p-1)) => p /*1437*/
+hover:(p-1) => {} /*1438*/
+hover:( /*1439*/
+hover:(p-1 p-2 /*1440*/
+x:(content-['a\' b'] p-2) /*1441*/
+x:(content-["a\" b"] p-2) /*1442*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1443*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1444*/
+a:b:(c d) /*1445*/
+a-:(b c) /*1446*/
+hover:(p-1	abc	p-2) /*1447*/
+hover:(
+p-1
+p-2
+) /*1448*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1449*/
+prefix: a-(~ b c) /*1450*/
+hover:(bg-[url('http://x1451/a_b.png')] p-1) /*1451*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1452*/
+foo:(bar:(baz:(p-1 p-2))) /*1453*/
+[x:(pq)]hover:(p-1 p-2) /*1454*/
+:hover:(p-1 p-2) /*1455*/
+hover:(　p-1 p-2　) /*1456*/
+hover:(p-7 m-1) /*1457*/
+<script>const fn1458 = () => { hover:(p6) => {} }</script> /*1458*/
+const s1459 = 'hover:(p-1 p-2)' /*1459*/
+hover:(content-['a b'] p-2) /*1460*/
+hover:(content-["a b"] p-2) /*1461*/
+[&[data-x="a b"]]:(p-1 m-2) /*1462*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1463*/
+a-(b c-(d e f)) /*1464*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1465*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1466*/
+<div class="word1467.replace(/-(w)/g)" /> /*1467*/
+const arrow1468 = (hover:(p-1)) => p /*1468*/
+hover:(p-1) => {} /*1469*/
+hover:( /*1470*/
+hover:(p-1 p-2 /*1471*/
+x:(content-['a\' b'] p-2) /*1472*/
+x:(content-["a\" b"] p-2) /*1473*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1474*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1475*/
+a:b:(c d) /*1476*/
+a-:(b c) /*1477*/
+hover:(p-1	abc	p-2) /*1478*/
+hover:(
+p-1
+p-2
+) /*1479*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1480*/
+prefix: a-(~ b c) /*1481*/
+hover:(bg-[url('http://x1482/a_b.png')] p-1) /*1482*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1483*/
+foo:(bar:(baz:(p-1 p-2))) /*1484*/
+[x:(pq)]hover:(p-1 p-2) /*1485*/
+:hover:(p-1 p-2) /*1486*/
+hover:(　p-1 p-2　) /*1487*/
+hover:(p-8 m-4) /*1488*/
+<script>const fn1489 = () => { hover:(p6) => {} }</script> /*1489*/
+const s1490 = 'hover:(p-1 p-2)' /*1490*/
+hover:(content-['a b'] p-2) /*1491*/
+hover:(content-["a b"] p-2) /*1492*/
+[&[data-x="a b"]]:(p-1 m-2) /*1493*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1494*/
+a-(b c-(d e f)) /*1495*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1496*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1497*/
+<div class="word1498.replace(/-(w)/g)" /> /*1498*/
+const arrow1499 = (hover:(p-1)) => p /*1499*/
+hover:(p-1) => {} /*1500*/
+hover:( /*1501*/
+hover:(p-1 p-2 /*1502*/
+x:(content-['a\' b'] p-2) /*1503*/
+x:(content-["a\" b"] p-2) /*1504*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1505*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1506*/
+a:b:(c d) /*1507*/
+a-:(b c) /*1508*/
+hover:(p-1	abc	p-2) /*1509*/
+hover:(
+p-1
+p-2
+) /*1510*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1511*/
+prefix: a-(~ b c) /*1512*/
+hover:(bg-[url('http://x1513/a_b.png')] p-1) /*1513*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1514*/
+foo:(bar:(baz:(p-1 p-2))) /*1515*/
+[x:(pq)]hover:(p-1 p-2) /*1516*/
+:hover:(p-1 p-2) /*1517*/
+hover:(　p-1 p-2　) /*1518*/
+hover:(p-9 m-0) /*1519*/
+<script>const fn1520 = () => { hover:(p6) => {} }</script> /*1520*/
+const s1521 = 'hover:(p-1 p-2)' /*1521*/
+hover:(content-['a b'] p-2) /*1522*/
+hover:(content-["a b"] p-2) /*1523*/
+[&[data-x="a b"]]:(p-1 m-2) /*1524*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1525*/
+a-(b c-(d e f)) /*1526*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1527*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1528*/
+<div class="word1529.replace(/-(w)/g)" /> /*1529*/
+const arrow1530 = (hover:(p-1)) => p /*1530*/
+hover:(p-1) => {} /*1531*/
+hover:( /*1532*/
+hover:(p-1 p-2 /*1533*/
+x:(content-['a\' b'] p-2) /*1534*/
+x:(content-["a\" b"] p-2) /*1535*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1536*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1537*/
+a:b:(c d) /*1538*/
+a-:(b c) /*1539*/
+hover:(p-1	abc	p-2) /*1540*/
+hover:(
+p-1
+p-2
+) /*1541*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1542*/
+prefix: a-(~ b c) /*1543*/
+hover:(bg-[url('http://x1544/a_b.png')] p-1) /*1544*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1545*/
+foo:(bar:(baz:(p-1 p-2))) /*1546*/
+[x:(pq)]hover:(p-1 p-2) /*1547*/
+:hover:(p-1 p-2) /*1548*/
+hover:(　p-1 p-2　) /*1549*/
+hover:(p-0 m-3) /*1550*/
+<script>const fn1551 = () => { hover:(p6) => {} }</script> /*1551*/
+const s1552 = 'hover:(p-1 p-2)' /*1552*/
+hover:(content-['a b'] p-2) /*1553*/
+hover:(content-["a b"] p-2) /*1554*/
+[&[data-x="a b"]]:(p-1 m-2) /*1555*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1556*/
+a-(b c-(d e f)) /*1557*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1558*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1559*/
+<div class="word1560.replace(/-(w)/g)" /> /*1560*/
+const arrow1561 = (hover:(p-1)) => p /*1561*/
+hover:(p-1) => {} /*1562*/
+hover:( /*1563*/
+hover:(p-1 p-2 /*1564*/
+x:(content-['a\' b'] p-2) /*1565*/
+x:(content-["a\" b"] p-2) /*1566*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1567*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1568*/
+a:b:(c d) /*1569*/
+a-:(b c) /*1570*/
+hover:(p-1	abc	p-2) /*1571*/
+hover:(
+p-1
+p-2
+) /*1572*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1573*/
+prefix: a-(~ b c) /*1574*/
+hover:(bg-[url('http://x1575/a_b.png')] p-1) /*1575*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1576*/
+foo:(bar:(baz:(p-1 p-2))) /*1577*/
+[x:(pq)]hover:(p-1 p-2) /*1578*/
+:hover:(p-1 p-2) /*1579*/
+hover:(　p-1 p-2　) /*1580*/
+hover:(p-1 m-6) /*1581*/
+<script>const fn1582 = () => { hover:(p6) => {} }</script> /*1582*/
+const s1583 = 'hover:(p-1 p-2)' /*1583*/
+hover:(content-['a b'] p-2) /*1584*/
+hover:(content-["a b"] p-2) /*1585*/
+[&[data-x="a b"]]:(p-1 m-2) /*1586*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1587*/
+a-(b c-(d e f)) /*1588*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1589*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1590*/
+<div class="word1591.replace(/-(w)/g)" /> /*1591*/
+const arrow1592 = (hover:(p-1)) => p /*1592*/
+hover:(p-1) => {} /*1593*/
+hover:( /*1594*/
+hover:(p-1 p-2 /*1595*/
+x:(content-['a\' b'] p-2) /*1596*/
+x:(content-["a\" b"] p-2) /*1597*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1598*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1599*/
+a:b:(c d) /*1600*/
+a-:(b c) /*1601*/
+hover:(p-1	abc	p-2) /*1602*/
+hover:(
+p-1
+p-2
+) /*1603*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1604*/
+prefix: a-(~ b c) /*1605*/
+hover:(bg-[url('http://x1606/a_b.png')] p-1) /*1606*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1607*/
+foo:(bar:(baz:(p-1 p-2))) /*1608*/
+[x:(pq)]hover:(p-1 p-2) /*1609*/
+:hover:(p-1 p-2) /*1610*/
+hover:(　p-1 p-2　) /*1611*/
+hover:(p-2 m-2) /*1612*/
+<script>const fn1613 = () => { hover:(p6) => {} }</script> /*1613*/
+const s1614 = 'hover:(p-1 p-2)' /*1614*/
+hover:(content-['a b'] p-2) /*1615*/
+hover:(content-["a b"] p-2) /*1616*/
+[&[data-x="a b"]]:(p-1 m-2) /*1617*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1618*/
+a-(b c-(d e f)) /*1619*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1620*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1621*/
+<div class="word1622.replace(/-(w)/g)" /> /*1622*/
+const arrow1623 = (hover:(p-1)) => p /*1623*/
+hover:(p-1) => {} /*1624*/
+hover:( /*1625*/
+hover:(p-1 p-2 /*1626*/
+x:(content-['a\' b'] p-2) /*1627*/
+x:(content-["a\" b"] p-2) /*1628*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1629*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1630*/
+a:b:(c d) /*1631*/
+a-:(b c) /*1632*/
+hover:(p-1	abc	p-2) /*1633*/
+hover:(
+p-1
+p-2
+) /*1634*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1635*/
+prefix: a-(~ b c) /*1636*/
+hover:(bg-[url('http://x1637/a_b.png')] p-1) /*1637*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1638*/
+foo:(bar:(baz:(p-1 p-2))) /*1639*/
+[x:(pq)]hover:(p-1 p-2) /*1640*/
+:hover:(p-1 p-2) /*1641*/
+hover:(　p-1 p-2　) /*1642*/
+hover:(p-3 m-5) /*1643*/
+<script>const fn1644 = () => { hover:(p6) => {} }</script> /*1644*/
+const s1645 = 'hover:(p-1 p-2)' /*1645*/
+hover:(content-['a b'] p-2) /*1646*/
+hover:(content-["a b"] p-2) /*1647*/
+[&[data-x="a b"]]:(p-1 m-2) /*1648*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1649*/
+a-(b c-(d e f)) /*1650*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1651*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1652*/
+<div class="word1653.replace(/-(w)/g)" /> /*1653*/
+const arrow1654 = (hover:(p-1)) => p /*1654*/
+hover:(p-1) => {} /*1655*/
+hover:( /*1656*/
+hover:(p-1 p-2 /*1657*/
+x:(content-['a\' b'] p-2) /*1658*/
+x:(content-["a\" b"] p-2) /*1659*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1660*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1661*/
+a:b:(c d) /*1662*/
+a-:(b c) /*1663*/
+hover:(p-1	abc	p-2) /*1664*/
+hover:(
+p-1
+p-2
+) /*1665*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1666*/
+prefix: a-(~ b c) /*1667*/
+hover:(bg-[url('http://x1668/a_b.png')] p-1) /*1668*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1669*/
+foo:(bar:(baz:(p-1 p-2))) /*1670*/
+[x:(pq)]hover:(p-1 p-2) /*1671*/
+:hover:(p-1 p-2) /*1672*/
+hover:(　p-1 p-2　) /*1673*/
+hover:(p-4 m-1) /*1674*/
+<script>const fn1675 = () => { hover:(p6) => {} }</script> /*1675*/
+const s1676 = 'hover:(p-1 p-2)' /*1676*/
+hover:(content-['a b'] p-2) /*1677*/
+hover:(content-["a b"] p-2) /*1678*/
+[&[data-x="a b"]]:(p-1 m-2) /*1679*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1680*/
+a-(b c-(d e f)) /*1681*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1682*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1683*/
+<div class="word1684.replace(/-(w)/g)" /> /*1684*/
+const arrow1685 = (hover:(p-1)) => p /*1685*/
+hover:(p-1) => {} /*1686*/
+hover:( /*1687*/
+hover:(p-1 p-2 /*1688*/
+x:(content-['a\' b'] p-2) /*1689*/
+x:(content-["a\" b"] p-2) /*1690*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1691*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1692*/
+a:b:(c d) /*1693*/
+a-:(b c) /*1694*/
+hover:(p-1	abc	p-2) /*1695*/
+hover:(
+p-1
+p-2
+) /*1696*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1697*/
+prefix: a-(~ b c) /*1698*/
+hover:(bg-[url('http://x1699/a_b.png')] p-1) /*1699*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1700*/
+foo:(bar:(baz:(p-1 p-2))) /*1701*/
+[x:(pq)]hover:(p-1 p-2) /*1702*/
+:hover:(p-1 p-2) /*1703*/
+hover:(　p-1 p-2　) /*1704*/
+hover:(p-5 m-4) /*1705*/
+<script>const fn1706 = () => { hover:(p6) => {} }</script> /*1706*/
+const s1707 = 'hover:(p-1 p-2)' /*1707*/
+hover:(content-['a b'] p-2) /*1708*/
+hover:(content-["a b"] p-2) /*1709*/
+[&[data-x="a b"]]:(p-1 m-2) /*1710*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1711*/
+a-(b c-(d e f)) /*1712*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1713*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1714*/
+<div class="word1715.replace(/-(w)/g)" /> /*1715*/
+const arrow1716 = (hover:(p-1)) => p /*1716*/
+hover:(p-1) => {} /*1717*/
+hover:( /*1718*/
+hover:(p-1 p-2 /*1719*/
+x:(content-['a\' b'] p-2) /*1720*/
+x:(content-["a\" b"] p-2) /*1721*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1722*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1723*/
+a:b:(c d) /*1724*/
+a-:(b c) /*1725*/
+hover:(p-1	abc	p-2) /*1726*/
+hover:(
+p-1
+p-2
+) /*1727*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1728*/
+prefix: a-(~ b c) /*1729*/
+hover:(bg-[url('http://x1730/a_b.png')] p-1) /*1730*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1731*/
+foo:(bar:(baz:(p-1 p-2))) /*1732*/
+[x:(pq)]hover:(p-1 p-2) /*1733*/
+:hover:(p-1 p-2) /*1734*/
+hover:(　p-1 p-2　) /*1735*/
+hover:(p-6 m-0) /*1736*/
+<script>const fn1737 = () => { hover:(p6) => {} }</script> /*1737*/
+const s1738 = 'hover:(p-1 p-2)' /*1738*/
+hover:(content-['a b'] p-2) /*1739*/
+hover:(content-["a b"] p-2) /*1740*/
+[&[data-x="a b"]]:(p-1 m-2) /*1741*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1742*/
+a-(b c-(d e f)) /*1743*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1744*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1745*/
+<div class="word1746.replace(/-(w)/g)" /> /*1746*/
+const arrow1747 = (hover:(p-1)) => p /*1747*/
+hover:(p-1) => {} /*1748*/
+hover:( /*1749*/
+hover:(p-1 p-2 /*1750*/
+x:(content-['a\' b'] p-2) /*1751*/
+x:(content-["a\" b"] p-2) /*1752*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1753*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1754*/
+a:b:(c d) /*1755*/
+a-:(b c) /*1756*/
+hover:(p-1	abc	p-2) /*1757*/
+hover:(
+p-1
+p-2
+) /*1758*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1759*/
+prefix: a-(~ b c) /*1760*/
+hover:(bg-[url('http://x1761/a_b.png')] p-1) /*1761*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1762*/
+foo:(bar:(baz:(p-1 p-2))) /*1763*/
+[x:(pq)]hover:(p-1 p-2) /*1764*/
+:hover:(p-1 p-2) /*1765*/
+hover:(　p-1 p-2　) /*1766*/
+hover:(p-7 m-3) /*1767*/
+<script>const fn1768 = () => { hover:(p6) => {} }</script> /*1768*/
+const s1769 = 'hover:(p-1 p-2)' /*1769*/
+hover:(content-['a b'] p-2) /*1770*/
+hover:(content-["a b"] p-2) /*1771*/
+[&[data-x="a b"]]:(p-1 m-2) /*1772*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1773*/
+a-(b c-(d e f)) /*1774*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1775*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1776*/
+<div class="word1777.replace(/-(w)/g)" /> /*1777*/
+const arrow1778 = (hover:(p-1)) => p /*1778*/
+hover:(p-1) => {} /*1779*/
+hover:( /*1780*/
+hover:(p-1 p-2 /*1781*/
+x:(content-['a\' b'] p-2) /*1782*/
+x:(content-["a\" b"] p-2) /*1783*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1784*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1785*/
+a:b:(c d) /*1786*/
+a-:(b c) /*1787*/
+hover:(p-1	abc	p-2) /*1788*/
+hover:(
+p-1
+p-2
+) /*1789*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1790*/
+prefix: a-(~ b c) /*1791*/
+hover:(bg-[url('http://x1792/a_b.png')] p-1) /*1792*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1793*/
+foo:(bar:(baz:(p-1 p-2))) /*1794*/
+[x:(pq)]hover:(p-1 p-2) /*1795*/
+:hover:(p-1 p-2) /*1796*/
+hover:(　p-1 p-2　) /*1797*/
+hover:(p-8 m-6) /*1798*/
+<script>const fn1799 = () => { hover:(p6) => {} }</script> /*1799*/
+const s1800 = 'hover:(p-1 p-2)' /*1800*/
+hover:(content-['a b'] p-2) /*1801*/
+hover:(content-["a b"] p-2) /*1802*/
+[&[data-x="a b"]]:(p-1 m-2) /*1803*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1804*/
+a-(b c-(d e f)) /*1805*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1806*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1807*/
+<div class="word1808.replace(/-(w)/g)" /> /*1808*/
+const arrow1809 = (hover:(p-1)) => p /*1809*/
+hover:(p-1) => {} /*1810*/
+hover:( /*1811*/
+hover:(p-1 p-2 /*1812*/
+x:(content-['a\' b'] p-2) /*1813*/
+x:(content-["a\" b"] p-2) /*1814*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1815*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1816*/
+a:b:(c d) /*1817*/
+a-:(b c) /*1818*/
+hover:(p-1	abc	p-2) /*1819*/
+hover:(
+p-1
+p-2
+) /*1820*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1821*/
+prefix: a-(~ b c) /*1822*/
+hover:(bg-[url('http://x1823/a_b.png')] p-1) /*1823*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1824*/
+foo:(bar:(baz:(p-1 p-2))) /*1825*/
+[x:(pq)]hover:(p-1 p-2) /*1826*/
+:hover:(p-1 p-2) /*1827*/
+hover:(　p-1 p-2　) /*1828*/
+hover:(p-9 m-2) /*1829*/
+<script>const fn1830 = () => { hover:(p6) => {} }</script> /*1830*/
+const s1831 = 'hover:(p-1 p-2)' /*1831*/
+hover:(content-['a b'] p-2) /*1832*/
+hover:(content-["a b"] p-2) /*1833*/
+[&[data-x="a b"]]:(p-1 m-2) /*1834*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1835*/
+a-(b c-(d e f)) /*1836*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1837*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1838*/
+<div class="word1839.replace(/-(w)/g)" /> /*1839*/
+const arrow1840 = (hover:(p-1)) => p /*1840*/
+hover:(p-1) => {} /*1841*/
+hover:( /*1842*/
+hover:(p-1 p-2 /*1843*/
+x:(content-['a\' b'] p-2) /*1844*/
+x:(content-["a\" b"] p-2) /*1845*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1846*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1847*/
+a:b:(c d) /*1848*/
+a-:(b c) /*1849*/
+hover:(p-1	abc	p-2) /*1850*/
+hover:(
+p-1
+p-2
+) /*1851*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1852*/
+prefix: a-(~ b c) /*1853*/
+hover:(bg-[url('http://x1854/a_b.png')] p-1) /*1854*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1855*/
+foo:(bar:(baz:(p-1 p-2))) /*1856*/
+[x:(pq)]hover:(p-1 p-2) /*1857*/
+:hover:(p-1 p-2) /*1858*/
+hover:(　p-1 p-2　) /*1859*/
+hover:(p-0 m-5) /*1860*/
+<script>const fn1861 = () => { hover:(p6) => {} }</script> /*1861*/
+const s1862 = 'hover:(p-1 p-2)' /*1862*/
+hover:(content-['a b'] p-2) /*1863*/
+hover:(content-["a b"] p-2) /*1864*/
+[&[data-x="a b"]]:(p-1 m-2) /*1865*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1866*/
+a-(b c-(d e f)) /*1867*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1868*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1869*/
+<div class="word1870.replace(/-(w)/g)" /> /*1870*/
+const arrow1871 = (hover:(p-1)) => p /*1871*/
+hover:(p-1) => {} /*1872*/
+hover:( /*1873*/
+hover:(p-1 p-2 /*1874*/
+x:(content-['a\' b'] p-2) /*1875*/
+x:(content-["a\" b"] p-2) /*1876*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1877*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1878*/
+a:b:(c d) /*1879*/
+a-:(b c) /*1880*/
+hover:(p-1	abc	p-2) /*1881*/
+hover:(
+p-1
+p-2
+) /*1882*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1883*/
+prefix: a-(~ b c) /*1884*/
+hover:(bg-[url('http://x1885/a_b.png')] p-1) /*1885*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1886*/
+foo:(bar:(baz:(p-1 p-2))) /*1887*/
+[x:(pq)]hover:(p-1 p-2) /*1888*/
+:hover:(p-1 p-2) /*1889*/
+hover:(　p-1 p-2　) /*1890*/
+hover:(p-1 m-1) /*1891*/
+<script>const fn1892 = () => { hover:(p6) => {} }</script> /*1892*/
+const s1893 = 'hover:(p-1 p-2)' /*1893*/
+hover:(content-['a b'] p-2) /*1894*/
+hover:(content-["a b"] p-2) /*1895*/
+[&[data-x="a b"]]:(p-1 m-2) /*1896*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1897*/
+a-(b c-(d e f)) /*1898*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1899*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1900*/
+<div class="word1901.replace(/-(w)/g)" /> /*1901*/
+const arrow1902 = (hover:(p-1)) => p /*1902*/
+hover:(p-1) => {} /*1903*/
+hover:( /*1904*/
+hover:(p-1 p-2 /*1905*/
+x:(content-['a\' b'] p-2) /*1906*/
+x:(content-["a\" b"] p-2) /*1907*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1908*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1909*/
+a:b:(c d) /*1910*/
+a-:(b c) /*1911*/
+hover:(p-1	abc	p-2) /*1912*/
+hover:(
+p-1
+p-2
+) /*1913*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1914*/
+prefix: a-(~ b c) /*1915*/
+hover:(bg-[url('http://x1916/a_b.png')] p-1) /*1916*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1917*/
+foo:(bar:(baz:(p-1 p-2))) /*1918*/
+[x:(pq)]hover:(p-1 p-2) /*1919*/
+:hover:(p-1 p-2) /*1920*/
+hover:(　p-1 p-2　) /*1921*/
+hover:(p-2 m-4) /*1922*/
+<script>const fn1923 = () => { hover:(p6) => {} }</script> /*1923*/
+const s1924 = 'hover:(p-1 p-2)' /*1924*/
+hover:(content-['a b'] p-2) /*1925*/
+hover:(content-["a b"] p-2) /*1926*/
+[&[data-x="a b"]]:(p-1 m-2) /*1927*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1928*/
+a-(b c-(d e f)) /*1929*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1930*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1931*/
+<div class="word1932.replace(/-(w)/g)" /> /*1932*/
+const arrow1933 = (hover:(p-1)) => p /*1933*/
+hover:(p-1) => {} /*1934*/
+hover:( /*1935*/
+hover:(p-1 p-2 /*1936*/
+x:(content-['a\' b'] p-2) /*1937*/
+x:(content-["a\" b"] p-2) /*1938*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1939*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1940*/
+a:b:(c d) /*1941*/
+a-:(b c) /*1942*/
+hover:(p-1	abc	p-2) /*1943*/
+hover:(
+p-1
+p-2
+) /*1944*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1945*/
+prefix: a-(~ b c) /*1946*/
+hover:(bg-[url('http://x1947/a_b.png')] p-1) /*1947*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1948*/
+foo:(bar:(baz:(p-1 p-2))) /*1949*/
+[x:(pq)]hover:(p-1 p-2) /*1950*/
+:hover:(p-1 p-2) /*1951*/
+hover:(　p-1 p-2　) /*1952*/
+hover:(p-3 m-0) /*1953*/
+<script>const fn1954 = () => { hover:(p6) => {} }</script> /*1954*/
+const s1955 = 'hover:(p-1 p-2)' /*1955*/
+hover:(content-['a b'] p-2) /*1956*/
+hover:(content-["a b"] p-2) /*1957*/
+[&[data-x="a b"]]:(p-1 m-2) /*1958*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1959*/
+a-(b c-(d e f)) /*1960*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1961*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1962*/
+<div class="word1963.replace(/-(w)/g)" /> /*1963*/
+const arrow1964 = (hover:(p-1)) => p /*1964*/
+hover:(p-1) => {} /*1965*/
+hover:( /*1966*/
+hover:(p-1 p-2 /*1967*/
+x:(content-['a\' b'] p-2) /*1968*/
+x:(content-["a\" b"] p-2) /*1969*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*1970*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*1971*/
+a:b:(c d) /*1972*/
+a-:(b c) /*1973*/
+hover:(p-1	abc	p-2) /*1974*/
+hover:(
+p-1
+p-2
+) /*1975*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*1976*/
+prefix: a-(~ b c) /*1977*/
+hover:(bg-[url('http://x1978/a_b.png')] p-1) /*1978*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*1979*/
+foo:(bar:(baz:(p-1 p-2))) /*1980*/
+[x:(pq)]hover:(p-1 p-2) /*1981*/
+:hover:(p-1 p-2) /*1982*/
+hover:(　p-1 p-2　) /*1983*/
+hover:(p-4 m-3) /*1984*/
+<script>const fn1985 = () => { hover:(p6) => {} }</script> /*1985*/
+const s1986 = 'hover:(p-1 p-2)' /*1986*/
+hover:(content-['a b'] p-2) /*1987*/
+hover:(content-["a b"] p-2) /*1988*/
+[&[data-x="a b"]]:(p-1 m-2) /*1989*/
+sm:hover:(dark:(p-1 text-red) m-2) /*1990*/
+a-(b c-(d e f)) /*1991*/
+[&[[data-deep=b]]]:(p-1 p-2) /*1992*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*1993*/
+<div class="word1994.replace(/-(w)/g)" /> /*1994*/
+const arrow1995 = (hover:(p-1)) => p /*1995*/
+hover:(p-1) => {} /*1996*/
+hover:( /*1997*/
+hover:(p-1 p-2 /*1998*/
+x:(content-['a\' b'] p-2) /*1999*/
+x:(content-["a\" b"] p-2) /*2000*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2001*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2002*/
+a:b:(c d) /*2003*/
+a-:(b c) /*2004*/
+hover:(p-1	abc	p-2) /*2005*/
+hover:(
+p-1
+p-2
+) /*2006*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2007*/
+prefix: a-(~ b c) /*2008*/
+hover:(bg-[url('http://x2009/a_b.png')] p-1) /*2009*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2010*/
+foo:(bar:(baz:(p-1 p-2))) /*2011*/
+[x:(pq)]hover:(p-1 p-2) /*2012*/
+:hover:(p-1 p-2) /*2013*/
+hover:(　p-1 p-2　) /*2014*/
+hover:(p-5 m-6) /*2015*/
+<script>const fn2016 = () => { hover:(p6) => {} }</script> /*2016*/
+const s2017 = 'hover:(p-1 p-2)' /*2017*/
+hover:(content-['a b'] p-2) /*2018*/
+hover:(content-["a b"] p-2) /*2019*/
+[&[data-x="a b"]]:(p-1 m-2) /*2020*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2021*/
+a-(b c-(d e f)) /*2022*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2023*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2024*/
+<div class="word2025.replace(/-(w)/g)" /> /*2025*/
+const arrow2026 = (hover:(p-1)) => p /*2026*/
+hover:(p-1) => {} /*2027*/
+hover:( /*2028*/
+hover:(p-1 p-2 /*2029*/
+x:(content-['a\' b'] p-2) /*2030*/
+x:(content-["a\" b"] p-2) /*2031*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2032*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2033*/
+a:b:(c d) /*2034*/
+a-:(b c) /*2035*/
+hover:(p-1	abc	p-2) /*2036*/
+hover:(
+p-1
+p-2
+) /*2037*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2038*/
+prefix: a-(~ b c) /*2039*/
+hover:(bg-[url('http://x2040/a_b.png')] p-1) /*2040*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2041*/
+foo:(bar:(baz:(p-1 p-2))) /*2042*/
+[x:(pq)]hover:(p-1 p-2) /*2043*/
+:hover:(p-1 p-2) /*2044*/
+hover:(　p-1 p-2　) /*2045*/
+hover:(p-6 m-2) /*2046*/
+<script>const fn2047 = () => { hover:(p6) => {} }</script> /*2047*/
+const s2048 = 'hover:(p-1 p-2)' /*2048*/
+hover:(content-['a b'] p-2) /*2049*/
+hover:(content-["a b"] p-2) /*2050*/
+[&[data-x="a b"]]:(p-1 m-2) /*2051*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2052*/
+a-(b c-(d e f)) /*2053*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2054*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2055*/
+<div class="word2056.replace(/-(w)/g)" /> /*2056*/
+const arrow2057 = (hover:(p-1)) => p /*2057*/
+hover:(p-1) => {} /*2058*/
+hover:( /*2059*/
+hover:(p-1 p-2 /*2060*/
+x:(content-['a\' b'] p-2) /*2061*/
+x:(content-["a\" b"] p-2) /*2062*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2063*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2064*/
+a:b:(c d) /*2065*/
+a-:(b c) /*2066*/
+hover:(p-1	abc	p-2) /*2067*/
+hover:(
+p-1
+p-2
+) /*2068*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2069*/
+prefix: a-(~ b c) /*2070*/
+hover:(bg-[url('http://x2071/a_b.png')] p-1) /*2071*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2072*/
+foo:(bar:(baz:(p-1 p-2))) /*2073*/
+[x:(pq)]hover:(p-1 p-2) /*2074*/
+:hover:(p-1 p-2) /*2075*/
+hover:(　p-1 p-2　) /*2076*/
+hover:(p-7 m-5) /*2077*/
+<script>const fn2078 = () => { hover:(p6) => {} }</script> /*2078*/
+const s2079 = 'hover:(p-1 p-2)' /*2079*/
+hover:(content-['a b'] p-2) /*2080*/
+hover:(content-["a b"] p-2) /*2081*/
+[&[data-x="a b"]]:(p-1 m-2) /*2082*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2083*/
+a-(b c-(d e f)) /*2084*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2085*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2086*/
+<div class="word2087.replace(/-(w)/g)" /> /*2087*/
+const arrow2088 = (hover:(p-1)) => p /*2088*/
+hover:(p-1) => {} /*2089*/
+hover:( /*2090*/
+hover:(p-1 p-2 /*2091*/
+x:(content-['a\' b'] p-2) /*2092*/
+x:(content-["a\" b"] p-2) /*2093*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2094*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2095*/
+a:b:(c d) /*2096*/
+a-:(b c) /*2097*/
+hover:(p-1	abc	p-2) /*2098*/
+hover:(
+p-1
+p-2
+) /*2099*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2100*/
+prefix: a-(~ b c) /*2101*/
+hover:(bg-[url('http://x2102/a_b.png')] p-1) /*2102*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2103*/
+foo:(bar:(baz:(p-1 p-2))) /*2104*/
+[x:(pq)]hover:(p-1 p-2) /*2105*/
+:hover:(p-1 p-2) /*2106*/
+hover:(　p-1 p-2　) /*2107*/
+hover:(p-8 m-1) /*2108*/
+<script>const fn2109 = () => { hover:(p6) => {} }</script> /*2109*/
+const s2110 = 'hover:(p-1 p-2)' /*2110*/
+hover:(content-['a b'] p-2) /*2111*/
+hover:(content-["a b"] p-2) /*2112*/
+[&[data-x="a b"]]:(p-1 m-2) /*2113*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2114*/
+a-(b c-(d e f)) /*2115*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2116*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2117*/
+<div class="word2118.replace(/-(w)/g)" /> /*2118*/
+const arrow2119 = (hover:(p-1)) => p /*2119*/
+hover:(p-1) => {} /*2120*/
+hover:( /*2121*/
+hover:(p-1 p-2 /*2122*/
+x:(content-['a\' b'] p-2) /*2123*/
+x:(content-["a\" b"] p-2) /*2124*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2125*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2126*/
+a:b:(c d) /*2127*/
+a-:(b c) /*2128*/
+hover:(p-1	abc	p-2) /*2129*/
+hover:(
+p-1
+p-2
+) /*2130*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2131*/
+prefix: a-(~ b c) /*2132*/
+hover:(bg-[url('http://x2133/a_b.png')] p-1) /*2133*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2134*/
+foo:(bar:(baz:(p-1 p-2))) /*2135*/
+[x:(pq)]hover:(p-1 p-2) /*2136*/
+:hover:(p-1 p-2) /*2137*/
+hover:(　p-1 p-2　) /*2138*/
+hover:(p-9 m-4) /*2139*/
+<script>const fn2140 = () => { hover:(p6) => {} }</script> /*2140*/
+const s2141 = 'hover:(p-1 p-2)' /*2141*/
+hover:(content-['a b'] p-2) /*2142*/
+hover:(content-["a b"] p-2) /*2143*/
+[&[data-x="a b"]]:(p-1 m-2) /*2144*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2145*/
+a-(b c-(d e f)) /*2146*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2147*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2148*/
+<div class="word2149.replace(/-(w)/g)" /> /*2149*/
+const arrow2150 = (hover:(p-1)) => p /*2150*/
+hover:(p-1) => {} /*2151*/
+hover:( /*2152*/
+hover:(p-1 p-2 /*2153*/
+x:(content-['a\' b'] p-2) /*2154*/
+x:(content-["a\" b"] p-2) /*2155*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2156*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2157*/
+a:b:(c d) /*2158*/
+a-:(b c) /*2159*/
+hover:(p-1	abc	p-2) /*2160*/
+hover:(
+p-1
+p-2
+) /*2161*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2162*/
+prefix: a-(~ b c) /*2163*/
+hover:(bg-[url('http://x2164/a_b.png')] p-1) /*2164*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2165*/
+foo:(bar:(baz:(p-1 p-2))) /*2166*/
+[x:(pq)]hover:(p-1 p-2) /*2167*/
+:hover:(p-1 p-2) /*2168*/
+hover:(　p-1 p-2　) /*2169*/
+hover:(p-0 m-0) /*2170*/
+<script>const fn2171 = () => { hover:(p6) => {} }</script> /*2171*/
+const s2172 = 'hover:(p-1 p-2)' /*2172*/
+hover:(content-['a b'] p-2) /*2173*/
+hover:(content-["a b"] p-2) /*2174*/
+[&[data-x="a b"]]:(p-1 m-2) /*2175*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2176*/
+a-(b c-(d e f)) /*2177*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2178*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2179*/
+<div class="word2180.replace(/-(w)/g)" /> /*2180*/
+const arrow2181 = (hover:(p-1)) => p /*2181*/
+hover:(p-1) => {} /*2182*/
+hover:( /*2183*/
+hover:(p-1 p-2 /*2184*/
+x:(content-['a\' b'] p-2) /*2185*/
+x:(content-["a\" b"] p-2) /*2186*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2187*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2188*/
+a:b:(c d) /*2189*/
+a-:(b c) /*2190*/
+hover:(p-1	abc	p-2) /*2191*/
+hover:(
+p-1
+p-2
+) /*2192*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2193*/
+prefix: a-(~ b c) /*2194*/
+hover:(bg-[url('http://x2195/a_b.png')] p-1) /*2195*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2196*/
+foo:(bar:(baz:(p-1 p-2))) /*2197*/
+[x:(pq)]hover:(p-1 p-2) /*2198*/
+:hover:(p-1 p-2) /*2199*/
+hover:(　p-1 p-2　) /*2200*/
+hover:(p-1 m-3) /*2201*/
+<script>const fn2202 = () => { hover:(p6) => {} }</script> /*2202*/
+const s2203 = 'hover:(p-1 p-2)' /*2203*/
+hover:(content-['a b'] p-2) /*2204*/
+hover:(content-["a b"] p-2) /*2205*/
+[&[data-x="a b"]]:(p-1 m-2) /*2206*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2207*/
+a-(b c-(d e f)) /*2208*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2209*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2210*/
+<div class="word2211.replace(/-(w)/g)" /> /*2211*/
+const arrow2212 = (hover:(p-1)) => p /*2212*/
+hover:(p-1) => {} /*2213*/
+hover:( /*2214*/
+hover:(p-1 p-2 /*2215*/
+x:(content-['a\' b'] p-2) /*2216*/
+x:(content-["a\" b"] p-2) /*2217*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2218*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2219*/
+a:b:(c d) /*2220*/
+a-:(b c) /*2221*/
+hover:(p-1	abc	p-2) /*2222*/
+hover:(
+p-1
+p-2
+) /*2223*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2224*/
+prefix: a-(~ b c) /*2225*/
+hover:(bg-[url('http://x2226/a_b.png')] p-1) /*2226*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2227*/
+foo:(bar:(baz:(p-1 p-2))) /*2228*/
+[x:(pq)]hover:(p-1 p-2) /*2229*/
+:hover:(p-1 p-2) /*2230*/
+hover:(　p-1 p-2　) /*2231*/
+hover:(p-2 m-6) /*2232*/
+<script>const fn2233 = () => { hover:(p6) => {} }</script> /*2233*/
+const s2234 = 'hover:(p-1 p-2)' /*2234*/
+hover:(content-['a b'] p-2) /*2235*/
+hover:(content-["a b"] p-2) /*2236*/
+[&[data-x="a b"]]:(p-1 m-2) /*2237*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2238*/
+a-(b c-(d e f)) /*2239*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2240*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2241*/
+<div class="word2242.replace(/-(w)/g)" /> /*2242*/
+const arrow2243 = (hover:(p-1)) => p /*2243*/
+hover:(p-1) => {} /*2244*/
+hover:( /*2245*/
+hover:(p-1 p-2 /*2246*/
+x:(content-['a\' b'] p-2) /*2247*/
+x:(content-["a\" b"] p-2) /*2248*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2249*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2250*/
+a:b:(c d) /*2251*/
+a-:(b c) /*2252*/
+hover:(p-1	abc	p-2) /*2253*/
+hover:(
+p-1
+p-2
+) /*2254*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2255*/
+prefix: a-(~ b c) /*2256*/
+hover:(bg-[url('http://x2257/a_b.png')] p-1) /*2257*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2258*/
+foo:(bar:(baz:(p-1 p-2))) /*2259*/
+[x:(pq)]hover:(p-1 p-2) /*2260*/
+:hover:(p-1 p-2) /*2261*/
+hover:(　p-1 p-2　) /*2262*/
+hover:(p-3 m-2) /*2263*/
+<script>const fn2264 = () => { hover:(p6) => {} }</script> /*2264*/
+const s2265 = 'hover:(p-1 p-2)' /*2265*/
+hover:(content-['a b'] p-2) /*2266*/
+hover:(content-["a b"] p-2) /*2267*/
+[&[data-x="a b"]]:(p-1 m-2) /*2268*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2269*/
+a-(b c-(d e f)) /*2270*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2271*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2272*/
+<div class="word2273.replace(/-(w)/g)" /> /*2273*/
+const arrow2274 = (hover:(p-1)) => p /*2274*/
+hover:(p-1) => {} /*2275*/
+hover:( /*2276*/
+hover:(p-1 p-2 /*2277*/
+x:(content-['a\' b'] p-2) /*2278*/
+x:(content-["a\" b"] p-2) /*2279*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2280*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2281*/
+a:b:(c d) /*2282*/
+a-:(b c) /*2283*/
+hover:(p-1	abc	p-2) /*2284*/
+hover:(
+p-1
+p-2
+) /*2285*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2286*/
+prefix: a-(~ b c) /*2287*/
+hover:(bg-[url('http://x2288/a_b.png')] p-1) /*2288*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2289*/
+foo:(bar:(baz:(p-1 p-2))) /*2290*/
+[x:(pq)]hover:(p-1 p-2) /*2291*/
+:hover:(p-1 p-2) /*2292*/
+hover:(　p-1 p-2　) /*2293*/
+hover:(p-4 m-5) /*2294*/
+<script>const fn2295 = () => { hover:(p6) => {} }</script> /*2295*/
+const s2296 = 'hover:(p-1 p-2)' /*2296*/
+hover:(content-['a b'] p-2) /*2297*/
+hover:(content-["a b"] p-2) /*2298*/
+[&[data-x="a b"]]:(p-1 m-2) /*2299*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2300*/
+a-(b c-(d e f)) /*2301*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2302*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2303*/
+<div class="word2304.replace(/-(w)/g)" /> /*2304*/
+const arrow2305 = (hover:(p-1)) => p /*2305*/
+hover:(p-1) => {} /*2306*/
+hover:( /*2307*/
+hover:(p-1 p-2 /*2308*/
+x:(content-['a\' b'] p-2) /*2309*/
+x:(content-["a\" b"] p-2) /*2310*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2311*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2312*/
+a:b:(c d) /*2313*/
+a-:(b c) /*2314*/
+hover:(p-1	abc	p-2) /*2315*/
+hover:(
+p-1
+p-2
+) /*2316*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2317*/
+prefix: a-(~ b c) /*2318*/
+hover:(bg-[url('http://x2319/a_b.png')] p-1) /*2319*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2320*/
+foo:(bar:(baz:(p-1 p-2))) /*2321*/
+[x:(pq)]hover:(p-1 p-2) /*2322*/
+:hover:(p-1 p-2) /*2323*/
+hover:(　p-1 p-2　) /*2324*/
+hover:(p-5 m-1) /*2325*/
+<script>const fn2326 = () => { hover:(p6) => {} }</script> /*2326*/
+const s2327 = 'hover:(p-1 p-2)' /*2327*/
+hover:(content-['a b'] p-2) /*2328*/
+hover:(content-["a b"] p-2) /*2329*/
+[&[data-x="a b"]]:(p-1 m-2) /*2330*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2331*/
+a-(b c-(d e f)) /*2332*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2333*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2334*/
+<div class="word2335.replace(/-(w)/g)" /> /*2335*/
+const arrow2336 = (hover:(p-1)) => p /*2336*/
+hover:(p-1) => {} /*2337*/
+hover:( /*2338*/
+hover:(p-1 p-2 /*2339*/
+x:(content-['a\' b'] p-2) /*2340*/
+x:(content-["a\" b"] p-2) /*2341*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2342*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2343*/
+a:b:(c d) /*2344*/
+a-:(b c) /*2345*/
+hover:(p-1	abc	p-2) /*2346*/
+hover:(
+p-1
+p-2
+) /*2347*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2348*/
+prefix: a-(~ b c) /*2349*/
+hover:(bg-[url('http://x2350/a_b.png')] p-1) /*2350*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2351*/
+foo:(bar:(baz:(p-1 p-2))) /*2352*/
+[x:(pq)]hover:(p-1 p-2) /*2353*/
+:hover:(p-1 p-2) /*2354*/
+hover:(　p-1 p-2　) /*2355*/
+hover:(p-6 m-4) /*2356*/
+<script>const fn2357 = () => { hover:(p6) => {} }</script> /*2357*/
+const s2358 = 'hover:(p-1 p-2)' /*2358*/
+hover:(content-['a b'] p-2) /*2359*/
+hover:(content-["a b"] p-2) /*2360*/
+[&[data-x="a b"]]:(p-1 m-2) /*2361*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2362*/
+a-(b c-(d e f)) /*2363*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2364*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2365*/
+<div class="word2366.replace(/-(w)/g)" /> /*2366*/
+const arrow2367 = (hover:(p-1)) => p /*2367*/
+hover:(p-1) => {} /*2368*/
+hover:( /*2369*/
+hover:(p-1 p-2 /*2370*/
+x:(content-['a\' b'] p-2) /*2371*/
+x:(content-["a\" b"] p-2) /*2372*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2373*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2374*/
+a:b:(c d) /*2375*/
+a-:(b c) /*2376*/
+hover:(p-1	abc	p-2) /*2377*/
+hover:(
+p-1
+p-2
+) /*2378*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2379*/
+prefix: a-(~ b c) /*2380*/
+hover:(bg-[url('http://x2381/a_b.png')] p-1) /*2381*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2382*/
+foo:(bar:(baz:(p-1 p-2))) /*2383*/
+[x:(pq)]hover:(p-1 p-2) /*2384*/
+:hover:(p-1 p-2) /*2385*/
+hover:(　p-1 p-2　) /*2386*/
+hover:(p-7 m-0) /*2387*/
+<script>const fn2388 = () => { hover:(p6) => {} }</script> /*2388*/
+const s2389 = 'hover:(p-1 p-2)' /*2389*/
+hover:(content-['a b'] p-2) /*2390*/
+hover:(content-["a b"] p-2) /*2391*/
+[&[data-x="a b"]]:(p-1 m-2) /*2392*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2393*/
+a-(b c-(d e f)) /*2394*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2395*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2396*/
+<div class="word2397.replace(/-(w)/g)" /> /*2397*/
+const arrow2398 = (hover:(p-1)) => p /*2398*/
+hover:(p-1) => {} /*2399*/
+hover:( /*2400*/
+hover:(p-1 p-2 /*2401*/
+x:(content-['a\' b'] p-2) /*2402*/
+x:(content-["a\" b"] p-2) /*2403*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2404*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2405*/
+a:b:(c d) /*2406*/
+a-:(b c) /*2407*/
+hover:(p-1	abc	p-2) /*2408*/
+hover:(
+p-1
+p-2
+) /*2409*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2410*/
+prefix: a-(~ b c) /*2411*/
+hover:(bg-[url('http://x2412/a_b.png')] p-1) /*2412*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2413*/
+foo:(bar:(baz:(p-1 p-2))) /*2414*/
+[x:(pq)]hover:(p-1 p-2) /*2415*/
+:hover:(p-1 p-2) /*2416*/
+hover:(　p-1 p-2　) /*2417*/
+hover:(p-8 m-3) /*2418*/
+<script>const fn2419 = () => { hover:(p6) => {} }</script> /*2419*/
+const s2420 = 'hover:(p-1 p-2)' /*2420*/
+hover:(content-['a b'] p-2) /*2421*/
+hover:(content-["a b"] p-2) /*2422*/
+[&[data-x="a b"]]:(p-1 m-2) /*2423*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2424*/
+a-(b c-(d e f)) /*2425*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2426*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2427*/
+<div class="word2428.replace(/-(w)/g)" /> /*2428*/
+const arrow2429 = (hover:(p-1)) => p /*2429*/
+hover:(p-1) => {} /*2430*/
+hover:( /*2431*/
+hover:(p-1 p-2 /*2432*/
+x:(content-['a\' b'] p-2) /*2433*/
+x:(content-["a\" b"] p-2) /*2434*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2435*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2436*/
+a:b:(c d) /*2437*/
+a-:(b c) /*2438*/
+hover:(p-1	abc	p-2) /*2439*/
+hover:(
+p-1
+p-2
+) /*2440*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2441*/
+prefix: a-(~ b c) /*2442*/
+hover:(bg-[url('http://x2443/a_b.png')] p-1) /*2443*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2444*/
+foo:(bar:(baz:(p-1 p-2))) /*2445*/
+[x:(pq)]hover:(p-1 p-2) /*2446*/
+:hover:(p-1 p-2) /*2447*/
+hover:(　p-1 p-2　) /*2448*/
+hover:(p-9 m-6) /*2449*/
+<script>const fn2450 = () => { hover:(p6) => {} }</script> /*2450*/
+const s2451 = 'hover:(p-1 p-2)' /*2451*/
+hover:(content-['a b'] p-2) /*2452*/
+hover:(content-["a b"] p-2) /*2453*/
+[&[data-x="a b"]]:(p-1 m-2) /*2454*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2455*/
+a-(b c-(d e f)) /*2456*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2457*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2458*/
+<div class="word2459.replace(/-(w)/g)" /> /*2459*/
+const arrow2460 = (hover:(p-1)) => p /*2460*/
+hover:(p-1) => {} /*2461*/
+hover:( /*2462*/
+hover:(p-1 p-2 /*2463*/
+x:(content-['a\' b'] p-2) /*2464*/
+x:(content-["a\" b"] p-2) /*2465*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2466*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2467*/
+a:b:(c d) /*2468*/
+a-:(b c) /*2469*/
+hover:(p-1	abc	p-2) /*2470*/
+hover:(
+p-1
+p-2
+) /*2471*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2472*/
+prefix: a-(~ b c) /*2473*/
+hover:(bg-[url('http://x2474/a_b.png')] p-1) /*2474*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2475*/
+foo:(bar:(baz:(p-1 p-2))) /*2476*/
+[x:(pq)]hover:(p-1 p-2) /*2477*/
+:hover:(p-1 p-2) /*2478*/
+hover:(　p-1 p-2　) /*2479*/
+hover:(p-0 m-2) /*2480*/
+<script>const fn2481 = () => { hover:(p6) => {} }</script> /*2481*/
+const s2482 = 'hover:(p-1 p-2)' /*2482*/
+hover:(content-['a b'] p-2) /*2483*/
+hover:(content-["a b"] p-2) /*2484*/
+[&[data-x="a b"]]:(p-1 m-2) /*2485*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2486*/
+a-(b c-(d e f)) /*2487*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2488*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2489*/
+<div class="word2490.replace(/-(w)/g)" /> /*2490*/
+const arrow2491 = (hover:(p-1)) => p /*2491*/
+hover:(p-1) => {} /*2492*/
+hover:( /*2493*/
+hover:(p-1 p-2 /*2494*/
+x:(content-['a\' b'] p-2) /*2495*/
+x:(content-["a\" b"] p-2) /*2496*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2497*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2498*/
+a:b:(c d) /*2499*/
+a-:(b c) /*2500*/
+hover:(p-1	abc	p-2) /*2501*/
+hover:(
+p-1
+p-2
+) /*2502*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2503*/
+prefix: a-(~ b c) /*2504*/
+hover:(bg-[url('http://x2505/a_b.png')] p-1) /*2505*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2506*/
+foo:(bar:(baz:(p-1 p-2))) /*2507*/
+[x:(pq)]hover:(p-1 p-2) /*2508*/
+:hover:(p-1 p-2) /*2509*/
+hover:(　p-1 p-2　) /*2510*/
+hover:(p-1 m-5) /*2511*/
+<script>const fn2512 = () => { hover:(p6) => {} }</script> /*2512*/
+const s2513 = 'hover:(p-1 p-2)' /*2513*/
+hover:(content-['a b'] p-2) /*2514*/
+hover:(content-["a b"] p-2) /*2515*/
+[&[data-x="a b"]]:(p-1 m-2) /*2516*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2517*/
+a-(b c-(d e f)) /*2518*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2519*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2520*/
+<div class="word2521.replace(/-(w)/g)" /> /*2521*/
+const arrow2522 = (hover:(p-1)) => p /*2522*/
+hover:(p-1) => {} /*2523*/
+hover:( /*2524*/
+hover:(p-1 p-2 /*2525*/
+x:(content-['a\' b'] p-2) /*2526*/
+x:(content-["a\" b"] p-2) /*2527*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2528*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2529*/
+a:b:(c d) /*2530*/
+a-:(b c) /*2531*/
+hover:(p-1	abc	p-2) /*2532*/
+hover:(
+p-1
+p-2
+) /*2533*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2534*/
+prefix: a-(~ b c) /*2535*/
+hover:(bg-[url('http://x2536/a_b.png')] p-1) /*2536*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2537*/
+foo:(bar:(baz:(p-1 p-2))) /*2538*/
+[x:(pq)]hover:(p-1 p-2) /*2539*/
+:hover:(p-1 p-2) /*2540*/
+hover:(　p-1 p-2　) /*2541*/
+hover:(p-2 m-1) /*2542*/
+<script>const fn2543 = () => { hover:(p6) => {} }</script> /*2543*/
+const s2544 = 'hover:(p-1 p-2)' /*2544*/
+hover:(content-['a b'] p-2) /*2545*/
+hover:(content-["a b"] p-2) /*2546*/
+[&[data-x="a b"]]:(p-1 m-2) /*2547*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2548*/
+a-(b c-(d e f)) /*2549*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2550*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2551*/
+<div class="word2552.replace(/-(w)/g)" /> /*2552*/
+const arrow2553 = (hover:(p-1)) => p /*2553*/
+hover:(p-1) => {} /*2554*/
+hover:( /*2555*/
+hover:(p-1 p-2 /*2556*/
+x:(content-['a\' b'] p-2) /*2557*/
+x:(content-["a\" b"] p-2) /*2558*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2559*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2560*/
+a:b:(c d) /*2561*/
+a-:(b c) /*2562*/
+hover:(p-1	abc	p-2) /*2563*/
+hover:(
+p-1
+p-2
+) /*2564*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2565*/
+prefix: a-(~ b c) /*2566*/
+hover:(bg-[url('http://x2567/a_b.png')] p-1) /*2567*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2568*/
+foo:(bar:(baz:(p-1 p-2))) /*2569*/
+[x:(pq)]hover:(p-1 p-2) /*2570*/
+:hover:(p-1 p-2) /*2571*/
+hover:(　p-1 p-2　) /*2572*/
+hover:(p-3 m-4) /*2573*/
+<script>const fn2574 = () => { hover:(p6) => {} }</script> /*2574*/
+const s2575 = 'hover:(p-1 p-2)' /*2575*/
+hover:(content-['a b'] p-2) /*2576*/
+hover:(content-["a b"] p-2) /*2577*/
+[&[data-x="a b"]]:(p-1 m-2) /*2578*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2579*/
+a-(b c-(d e f)) /*2580*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2581*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2582*/
+<div class="word2583.replace(/-(w)/g)" /> /*2583*/
+const arrow2584 = (hover:(p-1)) => p /*2584*/
+hover:(p-1) => {} /*2585*/
+hover:( /*2586*/
+hover:(p-1 p-2 /*2587*/
+x:(content-['a\' b'] p-2) /*2588*/
+x:(content-["a\" b"] p-2) /*2589*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2590*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2591*/
+a:b:(c d) /*2592*/
+a-:(b c) /*2593*/
+hover:(p-1	abc	p-2) /*2594*/
+hover:(
+p-1
+p-2
+) /*2595*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2596*/
+prefix: a-(~ b c) /*2597*/
+hover:(bg-[url('http://x2598/a_b.png')] p-1) /*2598*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2599*/
+foo:(bar:(baz:(p-1 p-2))) /*2600*/
+[x:(pq)]hover:(p-1 p-2) /*2601*/
+:hover:(p-1 p-2) /*2602*/
+hover:(　p-1 p-2　) /*2603*/
+hover:(p-4 m-0) /*2604*/
+<script>const fn2605 = () => { hover:(p6) => {} }</script> /*2605*/
+const s2606 = 'hover:(p-1 p-2)' /*2606*/
+hover:(content-['a b'] p-2) /*2607*/
+hover:(content-["a b"] p-2) /*2608*/
+[&[data-x="a b"]]:(p-1 m-2) /*2609*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2610*/
+a-(b c-(d e f)) /*2611*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2612*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2613*/
+<div class="word2614.replace(/-(w)/g)" /> /*2614*/
+const arrow2615 = (hover:(p-1)) => p /*2615*/
+hover:(p-1) => {} /*2616*/
+hover:( /*2617*/
+hover:(p-1 p-2 /*2618*/
+x:(content-['a\' b'] p-2) /*2619*/
+x:(content-["a\" b"] p-2) /*2620*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2621*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2622*/
+a:b:(c d) /*2623*/
+a-:(b c) /*2624*/
+hover:(p-1	abc	p-2) /*2625*/
+hover:(
+p-1
+p-2
+) /*2626*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2627*/
+prefix: a-(~ b c) /*2628*/
+hover:(bg-[url('http://x2629/a_b.png')] p-1) /*2629*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2630*/
+foo:(bar:(baz:(p-1 p-2))) /*2631*/
+[x:(pq)]hover:(p-1 p-2) /*2632*/
+:hover:(p-1 p-2) /*2633*/
+hover:(　p-1 p-2　) /*2634*/
+hover:(p-5 m-3) /*2635*/
+<script>const fn2636 = () => { hover:(p6) => {} }</script> /*2636*/
+const s2637 = 'hover:(p-1 p-2)' /*2637*/
+hover:(content-['a b'] p-2) /*2638*/
+hover:(content-["a b"] p-2) /*2639*/
+[&[data-x="a b"]]:(p-1 m-2) /*2640*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2641*/
+a-(b c-(d e f)) /*2642*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2643*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2644*/
+<div class="word2645.replace(/-(w)/g)" /> /*2645*/
+const arrow2646 = (hover:(p-1)) => p /*2646*/
+hover:(p-1) => {} /*2647*/
+hover:( /*2648*/
+hover:(p-1 p-2 /*2649*/
+x:(content-['a\' b'] p-2) /*2650*/
+x:(content-["a\" b"] p-2) /*2651*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2652*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2653*/
+a:b:(c d) /*2654*/
+a-:(b c) /*2655*/
+hover:(p-1	abc	p-2) /*2656*/
+hover:(
+p-1
+p-2
+) /*2657*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2658*/
+prefix: a-(~ b c) /*2659*/
+hover:(bg-[url('http://x2660/a_b.png')] p-1) /*2660*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2661*/
+foo:(bar:(baz:(p-1 p-2))) /*2662*/
+[x:(pq)]hover:(p-1 p-2) /*2663*/
+:hover:(p-1 p-2) /*2664*/
+hover:(　p-1 p-2　) /*2665*/
+hover:(p-6 m-6) /*2666*/
+<script>const fn2667 = () => { hover:(p6) => {} }</script> /*2667*/
+const s2668 = 'hover:(p-1 p-2)' /*2668*/
+hover:(content-['a b'] p-2) /*2669*/
+hover:(content-["a b"] p-2) /*2670*/
+[&[data-x="a b"]]:(p-1 m-2) /*2671*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2672*/
+a-(b c-(d e f)) /*2673*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2674*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2675*/
+<div class="word2676.replace(/-(w)/g)" /> /*2676*/
+const arrow2677 = (hover:(p-1)) => p /*2677*/
+hover:(p-1) => {} /*2678*/
+hover:( /*2679*/
+hover:(p-1 p-2 /*2680*/
+x:(content-['a\' b'] p-2) /*2681*/
+x:(content-["a\" b"] p-2) /*2682*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2683*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2684*/
+a:b:(c d) /*2685*/
+a-:(b c) /*2686*/
+hover:(p-1	abc	p-2) /*2687*/
+hover:(
+p-1
+p-2
+) /*2688*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2689*/
+prefix: a-(~ b c) /*2690*/
+hover:(bg-[url('http://x2691/a_b.png')] p-1) /*2691*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2692*/
+foo:(bar:(baz:(p-1 p-2))) /*2693*/
+[x:(pq)]hover:(p-1 p-2) /*2694*/
+:hover:(p-1 p-2) /*2695*/
+hover:(　p-1 p-2　) /*2696*/
+hover:(p-7 m-2) /*2697*/
+<script>const fn2698 = () => { hover:(p6) => {} }</script> /*2698*/
+const s2699 = 'hover:(p-1 p-2)' /*2699*/
+hover:(content-['a b'] p-2) /*2700*/
+hover:(content-["a b"] p-2) /*2701*/
+[&[data-x="a b"]]:(p-1 m-2) /*2702*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2703*/
+a-(b c-(d e f)) /*2704*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2705*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2706*/
+<div class="word2707.replace(/-(w)/g)" /> /*2707*/
+const arrow2708 = (hover:(p-1)) => p /*2708*/
+hover:(p-1) => {} /*2709*/
+hover:( /*2710*/
+hover:(p-1 p-2 /*2711*/
+x:(content-['a\' b'] p-2) /*2712*/
+x:(content-["a\" b"] p-2) /*2713*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2714*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2715*/
+a:b:(c d) /*2716*/
+a-:(b c) /*2717*/
+hover:(p-1	abc	p-2) /*2718*/
+hover:(
+p-1
+p-2
+) /*2719*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2720*/
+prefix: a-(~ b c) /*2721*/
+hover:(bg-[url('http://x2722/a_b.png')] p-1) /*2722*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2723*/
+foo:(bar:(baz:(p-1 p-2))) /*2724*/
+[x:(pq)]hover:(p-1 p-2) /*2725*/
+:hover:(p-1 p-2) /*2726*/
+hover:(　p-1 p-2　) /*2727*/
+hover:(p-8 m-5) /*2728*/
+<script>const fn2729 = () => { hover:(p6) => {} }</script> /*2729*/
+const s2730 = 'hover:(p-1 p-2)' /*2730*/
+hover:(content-['a b'] p-2) /*2731*/
+hover:(content-["a b"] p-2) /*2732*/
+[&[data-x="a b"]]:(p-1 m-2) /*2733*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2734*/
+a-(b c-(d e f)) /*2735*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2736*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2737*/
+<div class="word2738.replace(/-(w)/g)" /> /*2738*/
+const arrow2739 = (hover:(p-1)) => p /*2739*/
+hover:(p-1) => {} /*2740*/
+hover:( /*2741*/
+hover:(p-1 p-2 /*2742*/
+x:(content-['a\' b'] p-2) /*2743*/
+x:(content-["a\" b"] p-2) /*2744*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2745*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2746*/
+a:b:(c d) /*2747*/
+a-:(b c) /*2748*/
+hover:(p-1	abc	p-2) /*2749*/
+hover:(
+p-1
+p-2
+) /*2750*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2751*/
+prefix: a-(~ b c) /*2752*/
+hover:(bg-[url('http://x2753/a_b.png')] p-1) /*2753*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2754*/
+foo:(bar:(baz:(p-1 p-2))) /*2755*/
+[x:(pq)]hover:(p-1 p-2) /*2756*/
+:hover:(p-1 p-2) /*2757*/
+hover:(　p-1 p-2　) /*2758*/
+hover:(p-9 m-1) /*2759*/
+<script>const fn2760 = () => { hover:(p6) => {} }</script> /*2760*/
+const s2761 = 'hover:(p-1 p-2)' /*2761*/
+hover:(content-['a b'] p-2) /*2762*/
+hover:(content-["a b"] p-2) /*2763*/
+[&[data-x="a b"]]:(p-1 m-2) /*2764*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2765*/
+a-(b c-(d e f)) /*2766*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2767*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2768*/
+<div class="word2769.replace(/-(w)/g)" /> /*2769*/
+const arrow2770 = (hover:(p-1)) => p /*2770*/
+hover:(p-1) => {} /*2771*/
+hover:( /*2772*/
+hover:(p-1 p-2 /*2773*/
+x:(content-['a\' b'] p-2) /*2774*/
+x:(content-["a\" b"] p-2) /*2775*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2776*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2777*/
+a:b:(c d) /*2778*/
+a-:(b c) /*2779*/
+hover:(p-1	abc	p-2) /*2780*/
+hover:(
+p-1
+p-2
+) /*2781*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2782*/
+prefix: a-(~ b c) /*2783*/
+hover:(bg-[url('http://x2784/a_b.png')] p-1) /*2784*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2785*/
+foo:(bar:(baz:(p-1 p-2))) /*2786*/
+[x:(pq)]hover:(p-1 p-2) /*2787*/
+:hover:(p-1 p-2) /*2788*/
+hover:(　p-1 p-2　) /*2789*/
+hover:(p-0 m-4) /*2790*/
+<script>const fn2791 = () => { hover:(p6) => {} }</script> /*2791*/
+const s2792 = 'hover:(p-1 p-2)' /*2792*/
+hover:(content-['a b'] p-2) /*2793*/
+hover:(content-["a b"] p-2) /*2794*/
+[&[data-x="a b"]]:(p-1 m-2) /*2795*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2796*/
+a-(b c-(d e f)) /*2797*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2798*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2799*/
+<div class="word2800.replace(/-(w)/g)" /> /*2800*/
+const arrow2801 = (hover:(p-1)) => p /*2801*/
+hover:(p-1) => {} /*2802*/
+hover:( /*2803*/
+hover:(p-1 p-2 /*2804*/
+x:(content-['a\' b'] p-2) /*2805*/
+x:(content-["a\" b"] p-2) /*2806*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2807*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2808*/
+a:b:(c d) /*2809*/
+a-:(b c) /*2810*/
+hover:(p-1	abc	p-2) /*2811*/
+hover:(
+p-1
+p-2
+) /*2812*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2813*/
+prefix: a-(~ b c) /*2814*/
+hover:(bg-[url('http://x2815/a_b.png')] p-1) /*2815*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2816*/
+foo:(bar:(baz:(p-1 p-2))) /*2817*/
+[x:(pq)]hover:(p-1 p-2) /*2818*/
+:hover:(p-1 p-2) /*2819*/
+hover:(　p-1 p-2　) /*2820*/
+hover:(p-1 m-0) /*2821*/
+<script>const fn2822 = () => { hover:(p6) => {} }</script> /*2822*/
+const s2823 = 'hover:(p-1 p-2)' /*2823*/
+hover:(content-['a b'] p-2) /*2824*/
+hover:(content-["a b"] p-2) /*2825*/
+[&[data-x="a b"]]:(p-1 m-2) /*2826*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2827*/
+a-(b c-(d e f)) /*2828*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2829*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2830*/
+<div class="word2831.replace(/-(w)/g)" /> /*2831*/
+const arrow2832 = (hover:(p-1)) => p /*2832*/
+hover:(p-1) => {} /*2833*/
+hover:( /*2834*/
+hover:(p-1 p-2 /*2835*/
+x:(content-['a\' b'] p-2) /*2836*/
+x:(content-["a\" b"] p-2) /*2837*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2838*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2839*/
+a:b:(c d) /*2840*/
+a-:(b c) /*2841*/
+hover:(p-1	abc	p-2) /*2842*/
+hover:(
+p-1
+p-2
+) /*2843*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2844*/
+prefix: a-(~ b c) /*2845*/
+hover:(bg-[url('http://x2846/a_b.png')] p-1) /*2846*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2847*/
+foo:(bar:(baz:(p-1 p-2))) /*2848*/
+[x:(pq)]hover:(p-1 p-2) /*2849*/
+:hover:(p-1 p-2) /*2850*/
+hover:(　p-1 p-2　) /*2851*/
+hover:(p-2 m-3) /*2852*/
+<script>const fn2853 = () => { hover:(p6) => {} }</script> /*2853*/
+const s2854 = 'hover:(p-1 p-2)' /*2854*/
+hover:(content-['a b'] p-2) /*2855*/
+hover:(content-["a b"] p-2) /*2856*/
+[&[data-x="a b"]]:(p-1 m-2) /*2857*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2858*/
+a-(b c-(d e f)) /*2859*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2860*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2861*/
+<div class="word2862.replace(/-(w)/g)" /> /*2862*/
+const arrow2863 = (hover:(p-1)) => p /*2863*/
+hover:(p-1) => {} /*2864*/
+hover:( /*2865*/
+hover:(p-1 p-2 /*2866*/
+x:(content-['a\' b'] p-2) /*2867*/
+x:(content-["a\" b"] p-2) /*2868*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2869*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2870*/
+a:b:(c d) /*2871*/
+a-:(b c) /*2872*/
+hover:(p-1	abc	p-2) /*2873*/
+hover:(
+p-1
+p-2
+) /*2874*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2875*/
+prefix: a-(~ b c) /*2876*/
+hover:(bg-[url('http://x2877/a_b.png')] p-1) /*2877*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2878*/
+foo:(bar:(baz:(p-1 p-2))) /*2879*/
+[x:(pq)]hover:(p-1 p-2) /*2880*/
+:hover:(p-1 p-2) /*2881*/
+hover:(　p-1 p-2　) /*2882*/
+hover:(p-3 m-6) /*2883*/
+<script>const fn2884 = () => { hover:(p6) => {} }</script> /*2884*/
+const s2885 = 'hover:(p-1 p-2)' /*2885*/
+hover:(content-['a b'] p-2) /*2886*/
+hover:(content-["a b"] p-2) /*2887*/
+[&[data-x="a b"]]:(p-1 m-2) /*2888*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2889*/
+a-(b c-(d e f)) /*2890*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2891*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2892*/
+<div class="word2893.replace(/-(w)/g)" /> /*2893*/
+const arrow2894 = (hover:(p-1)) => p /*2894*/
+hover:(p-1) => {} /*2895*/
+hover:( /*2896*/
+hover:(p-1 p-2 /*2897*/
+x:(content-['a\' b'] p-2) /*2898*/
+x:(content-["a\" b"] p-2) /*2899*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2900*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2901*/
+a:b:(c d) /*2902*/
+a-:(b c) /*2903*/
+hover:(p-1	abc	p-2) /*2904*/
+hover:(
+p-1
+p-2
+) /*2905*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2906*/
+prefix: a-(~ b c) /*2907*/
+hover:(bg-[url('http://x2908/a_b.png')] p-1) /*2908*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2909*/
+foo:(bar:(baz:(p-1 p-2))) /*2910*/
+[x:(pq)]hover:(p-1 p-2) /*2911*/
+:hover:(p-1 p-2) /*2912*/
+hover:(　p-1 p-2　) /*2913*/
+hover:(p-4 m-2) /*2914*/
+<script>const fn2915 = () => { hover:(p6) => {} }</script> /*2915*/
+const s2916 = 'hover:(p-1 p-2)' /*2916*/
+hover:(content-['a b'] p-2) /*2917*/
+hover:(content-["a b"] p-2) /*2918*/
+[&[data-x="a b"]]:(p-1 m-2) /*2919*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2920*/
+a-(b c-(d e f)) /*2921*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2922*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2923*/
+<div class="word2924.replace(/-(w)/g)" /> /*2924*/
+const arrow2925 = (hover:(p-1)) => p /*2925*/
+hover:(p-1) => {} /*2926*/
+hover:( /*2927*/
+hover:(p-1 p-2 /*2928*/
+x:(content-['a\' b'] p-2) /*2929*/
+x:(content-["a\" b"] p-2) /*2930*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2931*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2932*/
+a:b:(c d) /*2933*/
+a-:(b c) /*2934*/
+hover:(p-1	abc	p-2) /*2935*/
+hover:(
+p-1
+p-2
+) /*2936*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2937*/
+prefix: a-(~ b c) /*2938*/
+hover:(bg-[url('http://x2939/a_b.png')] p-1) /*2939*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2940*/
+foo:(bar:(baz:(p-1 p-2))) /*2941*/
+[x:(pq)]hover:(p-1 p-2) /*2942*/
+:hover:(p-1 p-2) /*2943*/
+hover:(　p-1 p-2　) /*2944*/
+hover:(p-5 m-5) /*2945*/
+<script>const fn2946 = () => { hover:(p6) => {} }</script> /*2946*/
+const s2947 = 'hover:(p-1 p-2)' /*2947*/
+hover:(content-['a b'] p-2) /*2948*/
+hover:(content-["a b"] p-2) /*2949*/
+[&[data-x="a b"]]:(p-1 m-2) /*2950*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2951*/
+a-(b c-(d e f)) /*2952*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2953*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2954*/
+<div class="word2955.replace(/-(w)/g)" /> /*2955*/
+const arrow2956 = (hover:(p-1)) => p /*2956*/
+hover:(p-1) => {} /*2957*/
+hover:( /*2958*/
+hover:(p-1 p-2 /*2959*/
+x:(content-['a\' b'] p-2) /*2960*/
+x:(content-["a\" b"] p-2) /*2961*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2962*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2963*/
+a:b:(c d) /*2964*/
+a-:(b c) /*2965*/
+hover:(p-1	abc	p-2) /*2966*/
+hover:(
+p-1
+p-2
+) /*2967*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2968*/
+prefix: a-(~ b c) /*2969*/
+hover:(bg-[url('http://x2970/a_b.png')] p-1) /*2970*/
+[&[aria-selected=true]]:(bg-accent/9/oklab text-accent-strong/oklab) /*2971*/
+foo:(bar:(baz:(p-1 p-2))) /*2972*/
+[x:(pq)]hover:(p-1 p-2) /*2973*/
+:hover:(p-1 p-2) /*2974*/
+hover:(　p-1 p-2　) /*2975*/
+hover:(p-6 m-1) /*2976*/
+<script>const fn2977 = () => { hover:(p6) => {} }</script> /*2977*/
+const s2978 = 'hover:(p-1 p-2)' /*2978*/
+hover:(content-['a b'] p-2) /*2979*/
+hover:(content-["a b"] p-2) /*2980*/
+[&[data-x="a b"]]:(p-1 m-2) /*2981*/
+sm:hover:(dark:(p-1 text-red) m-2) /*2982*/
+a-(b c-(d e f)) /*2983*/
+[&[[data-deep=b]]]:(p-1 p-2) /*2984*/
+hover:(grid-cols-[1fr_2fr] shadow-[0_0_0_1px_red]) /*2985*/
+<div class="word2986.replace(/-(w)/g)" /> /*2986*/
+const arrow2987 = (hover:(p-1)) => p /*2987*/
+hover:(p-1) => {} /*2988*/
+hover:( /*2989*/
+hover:(p-1 p-2 /*2990*/
+x:(content-['a\' b'] p-2) /*2991*/
+x:(content-["a\" b"] p-2) /*2992*/
+[&[open]]:(hover:([&[disabled]]:p-1 p-2)) /*2993*/
+hover:(@sm:text-red *:bg-blue **:p-1) /*2994*/
+a:b:(c d) /*2995*/
+a-:(b c) /*2996*/
+hover:(p-1	abc	p-2) /*2997*/
+hover:(
+p-1
+p-2
+) /*2998*/
+[&_p]:(text-(16px #9f4021) lh-18px) [&_img]:(w-full h-auto) /*2999*/

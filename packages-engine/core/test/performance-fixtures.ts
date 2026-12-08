@@ -193,3 +193,23 @@ export const mixedAsyncTokens: string[] = Array.from({ length: 2_000 }, (_, i) =
     return `async-${i}`
   return `candidate-${i}`
 })
+
+export const variantGroupProfile: UserConfig = {
+  ...variantProfile,
+  rules: [
+    ...(defaultProfile.rules || []),
+    [/^p-(\d+)$/, ([, n]: RegExpMatchArray) => ({ padding: `${n}px` })],
+    [/^m-(\d+)$/, ([, n]: RegExpMatchArray) => ({ margin: `${n}px` })],
+    ['text-red', { color: 'red' }],
+  ],
+}
+
+export const variantGroupSource = Array.from(
+  { length: 10_000 },
+  (_, i) => `hover:(p-${i % 100} m-${i % 50} text-red)`,
+).join(' ')
+
+export const distinctVariantGroupSource = Array.from(
+  { length: 10_000 },
+  (_, i) => `[&[data-id="${i}"]]:(p-${i % 100} m-${i % 50})`,
+).join(' ')

@@ -1,4 +1,4 @@
-import { createGenerator, resolveConfig } from '@unocss/core'
+import { collapseVariantGroup, createGenerator, expandVariantGroup, resolveConfig, sortRules } from '@unocss/core'
 import { it } from 'vitest'
 import {
   cssSerializationProfile,
@@ -6,6 +6,7 @@ import {
   customRuleProfile,
   customRuleToken,
   defaultProfile,
+  distinctVariantGroupSource,
   extractionSource,
   markupExtractionSource,
   mixedAsyncProfile,
@@ -14,6 +15,8 @@ import {
   presetScaleTokens,
   shortcutProfile,
   shortcutTokens,
+  variantGroupProfile,
+  variantGroupSource,
   variantProfile,
   variantToken,
   workloads,
@@ -30,6 +33,7 @@ await warmPresetScaleGenerator.generate(presetScaleTokens, { preflights: false, 
 const warmCssGenerator = await createGenerator(cssSerializationProfile)
 await warmCssGenerator.generate(cssSerializationTokens, { preflights: false, safelist: false })
 const warmCssTokenSet = new Set(cssSerializationTokens)
+const variantGroupGenerator = await createGenerator(variantGroupProfile)
 
 it('configuration resolution', async ({ bench }) => {
   await bench('default profile', async () => {
@@ -154,5 +158,20 @@ it('generation with css serialization', async ({ bench }) => {
   await bench('warm css serialization (merge, parents, layers)', async () => {
     const result = await warmCssGenerator.generate(warmCssTokenSet, { preflights: false, safelist: false })
     void result.css.length
+  }).run()
+})
+
+it('variant groups', async ({ bench }) => {
+  await bench('10k groups expand and sort', async () => {
+    const expanded = expandVariantGroup(variantGroupSource)
+    const sorted = await sortRules(variantGroupSource, variantGroupGenerator)
+    void expanded.length
+    void sorted.length
+  }).run()
+
+  await bench('10k distinct prefixes collapse', async () => {
+    const expanded = expandVariantGroup(distinctVariantGroupSource)
+    const prefixes = Array.from({ length: 10_000 }, (_, i) => `[&[data-id="${i}"]]:`)
+    void collapseVariantGroup(expanded, prefixes).length
   }).run()
 })
