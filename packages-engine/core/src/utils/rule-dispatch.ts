@@ -1,4 +1,6 @@
-import type { DynamicRule, ResolvedConfig } from '../types'
+import type { DynamicRule, ResolvedConfig, RuleContext, RuleMeta, Shortcut, ShortcutValue } from '../types'
+import { toArray } from './basic'
+import { isStaticShortcut } from './object'
 
 export interface CompiledDynamicRule<Theme extends object = object> {
   rule: DynamicRule<Theme>
@@ -818,4 +820,274 @@ export function createDynamicRuleDispatch<Theme extends object>(
     wildcard,
     noDashWildcard,
   }
+}
+
+export interface ShortcutIndex<Theme extends object = object> {
+  readonly shortcuts: readonly Shortcut<Theme>[]
+  readonly length: number
+  /** Plain static shortcuts (no `meta.prefix`): exact key -> first index in declaration order. */
+  readonly staticExact: Map<string, number>
+  /** Indices of shortcuts carrying `meta.prefix`, kept in declaration order. */
+  readonly prefixed: number[]
+  /** Plain dynamic shortcuts bucketed by a guaranteed first ASCII character. */
+  readonly asciiBuckets: (number[] | undefined)[]
+  /** Plain dynamic shortcuts bucketed by a guaranteed first non-ASCII character. */
+  readonly otherBuckets: Map<number, number[]> | null
+  /** Plain dynamic shortcuts whose possible first characters could not be extracted. */
+  readonly wildcard: number[]
+  /** Conservative substring hints for the boolean match pre-check, per index. */
+  readonly requiredSub: (string | undefined)[]
+}
+
+function addIndexToCharBucket(buckets: (number[] | undefined)[], code: number, index: number) {
+  let bucket = buckets[code]
+  if (!bucket) {
+    bucket = []
+    buckets[code] = bucket
+  }
+  bucket.push(index)
+}
+
+/**
+ * Build an ordered resolution index for the shortcut list.
+ *
+ * The index only narrows the candidates that can possibly match an input; the
+ * final match is always evaluated against the live shortcut entries in array
+ * order, so declaration-order precedence (including mixed static/dynamic
+ * entries and `meta.prefix` gating) is preserved.
+ */
+export function createShortcutIndex<Theme extends object>(shortcuts: readonly Shortcut<Theme>[]): ShortcutIndex<Theme> {
+  const length = shortcuts.length
+  const staticExact = new Map<string, number>()
+  const prefixed: number[] = []
+  // eslint-disable-next-line unicorn/no-new-array
+  const asciiBuckets: (number[] | undefined)[] = new Array(128)
+  let otherBuckets: Map<number, number[]> | null = null
+  const wildcard: number[] = []
+  // eslint-disable-next-line unicorn/no-new-array
+  const requiredSub: (string | undefined)[] = new Array(length)
+
+  for (let i = 0; i < length; i++) {
+    const shortcut = shortcuts[i]
+    if (shortcut[2]?.prefix) {
+      prefixed.push(i)
+      continue
+    }
+    if (typeof shortcut[0] === 'string') {
+      // Only the first entry for a duplicated static key can ever win: the
+      // ordered scan terminates on the first exact key match.
+      if (!staticExact.has(shortcut[0]))
+        staticExact.set(shortcut[0], i)
+      continue
+    }
+
+    const matcher = shortcut[0]
+    requiredSub[i] = extractRequiredLiteral(matcher).requiredSub
+
+    const fast = tryFastLiteralStart(matcher)
+    if (fast) {
+      addIndexToCharBucket(asciiBuckets, fast.charCode, i)
+      continue
+    }
+
+    const startChars = extractStartChars(matcher)
+    if (!startChars) {
+      wildcard.push(i)
+      continue
+    }
+    for (const code of startChars) {
+      if (code < 128) {
+        addIndexToCharBucket(asciiBuckets, code, i)
+      }
+      else {
+        if (!otherBuckets)
+          otherBuckets = new Map()
+        let bucket = otherBuckets.get(code)
+        if (!bucket) {
+          bucket = []
+          otherBuckets.set(code, bucket)
+        }
+        bucket.push(i)
+      }
+    }
+  }
+
+  return {
+    shortcuts,
+    length,
+    staticExact,
+    prefixed,
+    asciiBuckets,
+    otherBuckets,
+    wildcard,
+    requiredSub,
+  }
+}
+
+const shortcutIndexMap = new WeakMap<ResolvedConfig<any>, ShortcutIndex<any>>()
+
+/**
+ * Return the cached ordered shortcut index for a resolved config, rebuilding
+ * it when the live shortcut list is replaced or grows (compile-class style
+ * registrations append entries after generator creation).
+ */
+export function getShortcutIndex<Theme extends object>(config: ResolvedConfig<Theme>): ShortcutIndex<Theme> {
+  const shortcuts = config.shortcuts
+  const cached = shortcutIndexMap.get(config)
+  if (cached && cached.shortcuts === shortcuts && cached.length === shortcuts.length)
+    return cached as ShortcutIndex<Theme>
+  const index = createShortcutIndex(shortcuts)
+  shortcutIndexMap.set(config, index)
+  return index
+}
+
+/**
+ * Return the candidate indices for `input` sorted by declaration order.
+ * Every entry that can pass the per-entry match gate is included; the list is
+ * a conservative superset used to skip the otherwise linear full scan.
+ */
+export function collectShortcutCandidates<Theme extends object>(index: ShortcutIndex<Theme>, input: string): number[] {
+  const candidates: number[] = []
+
+  const staticHit = index.staticExact.get(input)
+  if (staticHit !== undefined)
+    candidates.push(staticHit)
+
+  for (let i = 0; i < index.prefixed.length; i++)
+    candidates.push(index.prefixed[i])
+
+  if (input.length > 0) {
+    const code = input.charCodeAt(0)
+    if (code < 128) {
+      const bucket = index.asciiBuckets[code]
+      if (bucket) {
+        for (let i = 0; i < bucket.length; i++)
+          candidates.push(bucket[i])
+      }
+    }
+    else {
+      const bucket = index.otherBuckets?.get(code)
+      if (bucket) {
+        for (let i = 0; i < bucket.length; i++)
+          candidates.push(bucket[i])
+      }
+    }
+  }
+
+  for (let i = 0; i < index.wildcard.length; i++)
+    candidates.push(index.wildcard[i])
+
+  candidates.sort((a, b) => a - b)
+  return candidates
+}
+
+export interface ShortcutHit<Theme extends object = object> {
+  index: number
+  shortcut: Shortcut<Theme>
+  result: string | ShortcutValue[]
+  meta?: RuleMeta
+}
+
+function shortcutMatchesInput<Theme extends object>(
+  shortcut: Shortcut<Theme>,
+  input: string,
+): { unprefixed: string } | undefined {
+  let unprefixed = input
+  if (shortcut[2]?.prefix) {
+    const prefixes = toArray(shortcut[2].prefix)
+    const prefix = prefixes.find(p => input.startsWith(p))
+    if (prefix == null)
+      return undefined
+    unprefixed = input.slice(prefix.length)
+  }
+  return { unprefixed }
+}
+
+/**
+ * Ordered shortcut resolution: evaluates candidates in declaration order and
+ * returns the first entry that matches and yields a body. Dynamic entries whose
+ * matcher matches but whose handler returns an empty result are skipped, so a
+ * later entry can still win.
+ */
+export function findShortcutHit<Theme extends object>(
+  shortcuts: readonly Shortcut<Theme>[],
+  input: string,
+  context: RuleContext<Theme>,
+  index: ShortcutIndex<Theme> | null | undefined,
+): ShortcutHit<Theme> | undefined {
+  const candidates = index && index.shortcuts === shortcuts && index.length === shortcuts.length
+    ? collectShortcutCandidates(index, input)
+    : Array.from({ length: shortcuts.length }, (_, i) => i)
+
+  for (let c = 0; c < candidates.length; c++) {
+    const indexInList = candidates[c]
+    const shortcut = shortcuts[indexInList]
+    const matched = shortcutMatchesInput(shortcut, input)
+    if (!matched)
+      continue
+    const { unprefixed } = matched
+
+    if (isStaticShortcut(shortcut)) {
+      if (shortcut[0] === unprefixed) {
+        return {
+          index: indexInList,
+          shortcut,
+          result: shortcut[1],
+          meta: shortcut[2],
+        }
+      }
+      continue
+    }
+
+    const match = unprefixed.match(shortcut[0])
+    if (!match)
+      continue
+    const result = shortcut[1](match, context)
+    if (result) {
+      return {
+        index: indexInList,
+        shortcut,
+        result,
+        meta: shortcut[2],
+      }
+    }
+  }
+  return undefined
+}
+
+/**
+ * Boolean counterpart of {@link findShortcutHit} used by the cheap pre-check:
+ * it only runs matchers (never shortcut handlers) and keeps the same ordering
+ * and prefix gating.
+ */
+export function hasShortcutMatch<Theme extends object>(
+  shortcuts: readonly Shortcut<Theme>[],
+  input: string,
+  index: ShortcutIndex<Theme> | null | undefined,
+): boolean {
+  const candidates = index && index.shortcuts === shortcuts && index.length === shortcuts.length
+    ? collectShortcutCandidates(index, input)
+    : Array.from({ length: shortcuts.length }, (_, i) => i)
+
+  for (let c = 0; c < candidates.length; c++) {
+    const indexInList = candidates[c]
+    const shortcut = shortcuts[indexInList]
+    const matched = shortcutMatchesInput(shortcut, input)
+    if (!matched)
+      continue
+    const { unprefixed } = matched
+
+    if (isStaticShortcut(shortcut)) {
+      if (shortcut[0] === unprefixed)
+        return true
+      continue
+    }
+
+    const requiredSub = index?.requiredSub[indexInList]
+    if (requiredSub && !unprefixed.includes(requiredSub))
+      continue
+    if (shortcut[0].test(unprefixed))
+      return true
+  }
+  return false
 }

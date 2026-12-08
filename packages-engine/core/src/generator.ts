@@ -2,9 +2,9 @@ import type { BlocklistMeta, BlocklistRule, BlocklistValue, ControlSymbols, Cont
 import { version } from '../package.json'
 import { resolveConfig } from './config'
 import { LAYER_DEFAULT, LAYER_PREFLIGHTS } from './constants'
-import { BetterMap, CountableSet, e, entriesToCss, expandVariantGroup, isCountableSet, isRawUtil, isStaticShortcut, isString, noop, normalizeCSSEntries, normalizeCSSValues, notNull, toArray, TwoKeyMap, uniq, VirtualKey, warnOnce } from './utils'
+import { BetterMap, CountableSet, e, entriesToCss, expandVariantGroup, isCountableSet, isRawUtil, isString, noop, normalizeCSSEntries, normalizeCSSValues, notNull, toArray, TwoKeyMap, uniq, VirtualKey, warnOnce } from './utils'
 import { createNanoEvents } from './utils/events'
-import { getDynamicRuleDispatch, getShortcutDispatch } from './utils/rule-dispatch'
+import { findShortcutHit, getDynamicRuleDispatch, getShortcutIndex, hasShortcutMatch } from './utils/rule-dispatch'
 import { getVariantDispatch, hasAnySeparator, matchesCompiledVariant } from './utils/variant-dispatch'
 
 export const symbols: ControlSymbols = {
@@ -1127,60 +1127,10 @@ class UnoGeneratorInternal<Theme extends object = object> {
 
   /** @internal */
   findMatchingShortcut(input: string): boolean {
-    const compiled = getShortcutDispatch(this.config)
     const shortcuts = this.config.shortcuts
-    if (compiled && compiled.length === shortcuts.length) {
-      for (let i = 0; i < compiled.length; i++) {
-        const entry = compiled[i]
-        if (!entry.hasPrefix) {
-          if (entry.isStatic) {
-            if (entry.staticKey === input)
-              return true
-          }
-          else {
-            if (entry.requiredSub && !input.includes(entry.requiredSub))
-              continue
-            if (entry.regex!.test(input))
-              return true
-          }
-          continue
-        }
-        const s = shortcuts[i]
-        const prefixes = toArray(s[2]!.prefix!)
-        const prefix = prefixes.find(p => input.startsWith(p))
-        if (prefix == null)
-          continue
-        const unprefixed = input.slice(prefix.length)
-        if (entry.isStatic) {
-          if (entry.staticKey === unprefixed)
-            return true
-        }
-        else if (entry.regex!.test(unprefixed)) {
-          return true
-        }
-      }
+    if (shortcuts.length === 0)
       return false
-    }
-
-    for (let i = 0; i < shortcuts.length; i++) {
-      const s = shortcuts[i]
-      let unprefixed = input
-      if (s[2]?.prefix) {
-        const prefixes = toArray(s[2].prefix)
-        const prefix = prefixes.find(p => input.startsWith(p))
-        if (prefix == null)
-          continue
-        unprefixed = input.slice(prefix.length)
-      }
-      if (isStaticShortcut(s)) {
-        if (s[0] === unprefixed)
-          return true
-      }
-      else if (s[0].test(unprefixed)) {
-        return true
-      }
-    }
-    return false
+    return hasShortcutMatch(shortcuts, input, getShortcutIndex(this.config))
   }
 
   /** @internal */
@@ -2507,39 +2457,13 @@ class UnoGeneratorInternal<Theme extends object = object> {
     let stringResult: string[] | undefined
     let inlineResult: ShortcutInlineValue[] | undefined
 
-    for (let i = 0; i < shortcutsLen; i++) {
-      const s = shortcuts[i]
-      let unprefixed = input
-      if (s[2]?.prefix) {
-        const prefixes = toArray(s[2].prefix)
-        const prefix = prefixes.find(p => input.startsWith(p))
-        if (prefix == null)
-          continue
-        unprefixed = input.slice(prefix.length)
-      }
-      if (isStaticShortcut(s)) {
-        if (s[0] === unprefixed) {
-          meta = meta || s[2]
-          result = s[1]
-          if (this.config.details) {
-            context.shortcuts = context.shortcuts ?? []
-            context.shortcuts.push(s)
-          }
-          break
-        }
-      }
-      else {
-        const match = unprefixed.match(s[0])
-        if (match)
-          result = s[1](match, context)
-        if (result) {
-          meta = meta || s[2]
-          if (this.config.details) {
-            context.shortcuts = context.shortcuts ?? []
-            context.shortcuts.push(s)
-          }
-          break
-        }
+    const hit = findShortcutHit(shortcuts, input, context, getShortcutIndex(this.config))
+    if (hit) {
+      meta = hit.meta
+      result = hit.result
+      if (this.config.details) {
+        context.shortcuts = context.shortcuts ?? []
+        context.shortcuts.push(hit.shortcut)
       }
     }
 
@@ -2598,33 +2522,11 @@ class UnoGeneratorInternal<Theme extends object = object> {
     let stringResult: string[] | undefined
     let inlineResult: ShortcutInlineValue[] | undefined
 
-    for (const s of this.config.shortcuts) {
-      let unprefixed = input
-      if (s[2]?.prefix) {
-        const prefixes = toArray(s[2].prefix)
-        const prefix = prefixes.find(i => input.startsWith(i))
-        if (prefix == null)
-          continue
-        unprefixed = input.slice(prefix.length)
-      }
-      if (isStaticShortcut(s)) {
-        if (s[0] === unprefixed) {
-          meta = meta || s[2]
-          result = s[1]
-          recordShortcut(s)
-          break
-        }
-      }
-      else {
-        const match = unprefixed.match(s[0])
-        if (match)
-          result = s[1](match, context)
-        if (result) {
-          meta = meta || s[2]
-          recordShortcut(s)
-          break
-        }
-      }
+    const hit = findShortcutHit(this.config.shortcuts, input, context, getShortcutIndex(this.config))
+    if (hit) {
+      meta = hit.meta
+      result = hit.result
+      recordShortcut(hit.shortcut)
     }
 
     if (result) {
