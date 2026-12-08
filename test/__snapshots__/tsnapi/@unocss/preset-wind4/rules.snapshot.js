@@ -77,6 +77,8 @@ export var rings /* const */
 export var rules /* const */
 export var screenReadersAccess /* const */
 export var scrollBehaviors /* const */
+export var scrollDrivenAnimations /* const */
+export var scrollDrivenAnimationsSupports /* const */
 export var scrolls /* const */
 export var shadowProperties /* const */
 export var sizes /* const */

@@ -21,6 +21,7 @@ import { placeholders } from './placeholder'
 import { alignments, boxSizing, flexGridJustifiesAlignments, floats, insets, justifies, orders, placements, positions, zIndexes } from './position'
 import { questionMark } from './question-mark'
 import { rings } from './ring'
+import { scrollDrivenAnimations } from './scroll-driven-animations'
 import { scrolls } from './scrolls'
 import { boxShadows } from './shadow'
 import { aspectRatio, sizes } from './size'
@@ -121,6 +122,7 @@ export const rules: Rule<Theme>[] = [
   filters,
   lineClamps,
   placeholders,
+  scrollDrivenAnimations,
   scrolls,
   tables,
   touchActions,

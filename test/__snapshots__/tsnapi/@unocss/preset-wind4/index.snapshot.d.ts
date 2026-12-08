@@ -79,6 +79,10 @@ export declare const shortcuts: import("@unocss/core").Shortcut<Theme>[];
 export declare const shorthands: {
   position: string[];
   globalKeyword: string[];
+  timelineAxis: string;
+  timelineName: string;
+  timelineScroller: string;
+  timelineRange: string;
 };
 export declare const theme: { /* collapsed */ }
 // #endregion

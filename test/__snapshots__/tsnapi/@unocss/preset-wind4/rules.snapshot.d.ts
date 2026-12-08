@@ -77,6 +77,8 @@ export declare const rings: Rule<Theme$1>[];
 export declare const rules: Rule<Theme$1>[];
 export declare const screenReadersAccess: Rule<Theme$1>[];
 export declare const scrollBehaviors: Rule<Theme$1>[];
+export declare const scrollDrivenAnimations: Rule<Theme$1>[];
+export declare const scrollDrivenAnimationsSupports: string;
 export declare const scrolls: Rule<Theme$1>[];
 export declare const shadowProperties: { /* collapsed */ }
 export declare const sizes: Rule<Theme$1>[];
